@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>RecompOS v2.4 — Pavan's Body Recomposition Operating System</title>
+  <title>RecompOS v2.5 — Pavan's Body Recomposition Operating System</title>
   <!-- Google Fonts: Inter & JetBrains Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -67,7 +67,8 @@
     }
 
     /* ==========================================================================
-       BASE RESET & TOUCH-FRIENDLY INTERACTION
+       BASE RESET & 
+TOUCH-FRIENDLY INTERACTION
        ========================================================================== */
     * {
       box-sizing: border-box;
@@ -94,7 +95,8 @@
     }
 
     .mono {
-      font-family: 'JetBrains Mono', monospace;
+      font-family: 'JetBrains Mono', 
+monospace;
     }
 
     .container {
@@ -106,7 +108,8 @@
 
     /* ==========================================================================
        HEADER & SKELETAL MUSCLE CARD
-       ========================================================================== */
+       ========================================================================== 
+*/
     header {
       display: flex;
       align-items: flex-start;
@@ -325,7 +328,8 @@
 
     .btn-ghost {
       background: var(--bg-elevated);
-      border: 1px solid var(--border-color);
+      border: 1px solid 
+var(--border-color);
       color: var(--text-secondary);
       padding: 7px 12px;
       border-radius: var(--radius-sm);
@@ -368,7 +372,8 @@
 
     /* ==========================================================================
        TAB 1: NUTRITION TARGETS & HABIT CHECKLIST
-       ========================================================================== */
+       =======================
+=================================================== */
     .macro-targets-grid {
       display: grid;
       grid-template-columns: 1fr;
@@ -627,7 +632,8 @@
       align-items: flex-start;
       gap: 12px;
       background: var(--bg-elevated);
-      border: 1px solid var(--border-color);
+      border: 1px solid 
+var(--border-color);
       border-radius: var(--radius-md);
       padding: 13px;
       transition: all 0.2s ease;
@@ -839,7 +845,8 @@
 
     /* ==========================================================================
        TAB 3: KITCHEN SESSION PREP CHECKLIST & CALCULATOR
-       ========================================================================== */
+       ========================================================================== 
+*/
     .kitchen-summary-strip {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -1153,7 +1160,7 @@
     <header>
       <div>
         <div class="brand-title">
-          <h1>RecompOS v2.4</h1>
+          <h1>RecompOS v2.5</h1>
           <span class="version-badge">ACTIVE • WEEK 2</span>
         </div>
         <p class="subtitle">Body Recomposition &amp; Home Circuit Operating System &bull; 6'0" &bull; 26M</p>
@@ -1178,7 +1185,8 @@
          4-TAB NAVIGATION BAR
          ========================================================================== -->
     <nav class="tab-nav" role="tablist" aria-label="RecompOS Sections">
-      <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-tab="tab-daily">
+      <button type="button" class="tab-btn active" role="tab" aria-selected="true" 
+data-tab="tab-daily">
         <span>📋</span>
         <span>Daily OS</span>
       </button>
@@ -1198,7 +1206,8 @@
 
     <!-- ======================================================================
          TAB 1: DAILY PROTOCOL & HABIT CHECKLISTS
-         ====================================================================== -->
+         ====================================================================== 
+-->
     <main id="tab-daily" class="tab-panel active" role="tabpanel">
       <div class="card">
         <div class="card-header">
@@ -1219,7 +1228,8 @@
 
           <div class="target-box">
             <div class="target-box-top">
-              <span class="target-name">Protein Ramp</span>
+              <span 
+class="target-name">Protein Ramp</span>
               <span class="target-val">125–135g</span>
             </div>
             <p class="target-desc">Gradual step-up to keep digestion smooth while protecting 32.4 kg muscle.</p>
@@ -1262,7 +1272,8 @@
           <div class="mini-bar">
             <div class="mini-bar-fill" id="habitBarFill"></div>
           </div>
-          <span class="mono" style="font-size: 0.8rem; font-weight: 700; color: var(--accent);" id="habitCountText">0/5</span>
+          <span class="mono" 
+style="font-size: 0.8rem; font-weight: 700; color: var(--accent);" id="habitCountText">0/5</span>
         </div>
 
         <div id="habitList"></div>
@@ -1271,28 +1282,30 @@
 
     <!-- ======================================================================
          TAB 2: 4-DAY HOME CIRCUIT SPLIT + PER-WORKOUT ROUNDS + REST TIMER
-         ====================================================================== -->
+         ==============================================
+======================== -->
     <section id="tab-circuits" class="tab-panel" role="tabpanel">
       <!-- Built-in Audio Rest Timer -->
       <div class="timer-card">
         <div class="timer-top">
           <div>
-            <div class="timer-display" id="timerDisplay">00:20</div>
+            <div class="timer-display" id="timerDisplay">00:30</div>
             <div class="timer-status" id="timerStatus">Ready &bull; Web Audio beep enabled</div>
           </div>
           <div style="display: flex; gap: 8px;">
-            <button type="button" class="btn-ghost" id="timerPauseBtn">Pause</button>
+            <button type="button" class="btn-ghost" 
+id="timerPauseBtn">Pause</button>
             <button type="button" class="btn-ghost" id="timerStopBtn">Reset</button>
           </div>
         </div>
 
         <div class="timer-presets">
-          <button type="button" class="preset-btn" data-seconds="20" data-label="Transition Rest">
-            <span class="p-time">20s</span>
+          <button type="button" class="preset-btn" data-seconds="30" data-label="Transition Rest">
+            <span class="p-time">30s</span>
             <span class="p-label">Transition</span>
           </button>
-          <button type="button" class="preset-btn" data-seconds="75" data-label="Round Rest">
-            <span class="p-time">75s</span>
+          <button type="button" class="preset-btn" data-seconds="90" data-label="Round Rest">
+            <span class="p-time">90s</span>
             <span class="p-label">Round Rest</span>
           </button>
           <button type="button" class="preset-btn" data-seconds="40" data-label="Work Interval">
@@ -1315,7 +1328,8 @@
       <div class="card">
         <div class="card-header">
           <h2 class="card-title" id="workoutDayTitle">Day 1 (Mon) — Legs &amp; Core (3–4 Rounds)</h2>
-          <button type="button" class="btn-ghost" id="resetWorkoutBtn">Reset Workout</button>
+          <button type="button" 
+class="btn-ghost" id="resetWorkoutBtn">Reset Workout</button>
         </div>
 
         <div id="workoutContainer"></div>
@@ -1324,7 +1338,8 @@
 
     <!-- ======================================================================
          TAB 3: KITCHEN SESSION PREP CHECKLIST & MACRO CALCULATOR
-         ====================================================================== -->
+         ==============================================
+======================== -->
     <section id="tab-kitchen" class="tab-panel" role="tabpanel">
       <!-- Session-Wise Kitchen Prep Checklist -->
       <div class="card">
@@ -1332,7 +1347,8 @@
           <h2 class="card-title">🥗 Daily Session-Wise Kitchen Checklist</h2>
           <div style="display: flex; align-items: center; gap: 8px;">
             <span class="version-badge" id="kitchenProgressBadge">0 / 16 Prepped</span>
-            <button type="button" class="btn-ghost" id="resetKitchenBtn">Reset Day</button>
+            <button type="button" class="btn-ghost" 
+id="resetKitchenBtn">Reset Day</button>
           </div>
         </div>
 
@@ -1360,7 +1376,8 @@
 
         <div class="kitchen-guardrail-box">
           <strong>Oil &amp; Sugar Buffer (185 kcal room to 1,900 kcal):</strong> Add <strong>2–3 tsp cooking oil</strong> (90–135 kcal) &amp; <strong>2–3 tsp sugar</strong> (40–60 kcal) across the day.<br />
-          <strong>Fibre Swap Rule:</strong> If skipping <em>Carrot + Beetroot</em> at Noon, check off <strong>5 g Kapiva Isabgol</strong> (in 250–300 ml water) after Dinner.
+          <strong>Fibre Swap Rule:</strong> If skipping <em>Carrot + Beetroot</em> at Noon, check off <strong>5 g Kapiva Isabgol</
+strong> (in 250–300 ml water) after Dinner.
         </div>
 
         <div id="kitchenSessionsContainer"></div>
@@ -1391,7 +1408,8 @@
         <div class="calc-results">
           <div>
             <div class="res-label">Raw Equivalent</div>
-            <div class="res-val" id="resRaw">220 g</div>
+            <div class="res-val" 
+id="resRaw">220 g</div>
           </div>
           <div>
             <div class="res-label">Calories</div>
@@ -1403,7 +1421,8 @@
           </div>
         </div>
 
-        <p style="font-size: 0.76rem; color: var(--text-secondary); margin-top: 10px;">
+        <p style="font-size: 0.76rem; color: var(--text-secondary); 
+margin-top: 10px;">
           *Accounts for ~27% air-fryer moisture loss (160g cooked &approx; 220g raw). Butcher 70/30 breast/skinless-thigh mix adds ~16 kcal and trims ~3g protein per 220g raw.
         </p>
       </div>
@@ -1420,7 +1439,8 @@
             <span class="anchor-kcal">1,750–1,800 kcal Day</span>
           </div>
           <p class="anchor-body">
-            Use a <strong>2-meal structure</strong>: light morning breakfast (2 boiled egg whites + 1 scoop whey in water &approx; 185–330 kcal) + afternoon lunch of <strong>450–500g biryani rice</strong>, <strong>all fried fish pieces</strong>, and cucumber/onion raita. Skip dinner to stay cleanly inside your deficit.
+            Use a <strong>2-meal structure</strong>: light morning breakfast (2 boiled egg whites + 1 scoop whey in water &approx; 185–330 kcal) + afternoon lunch of <strong>450–500g biryani rice</strong>, <strong>all fried fish 
+pieces</strong>, and cucumber/onion raita. Skip dinner to stay cleanly inside your deficit.
           </p>
         </div>
 
@@ -1430,7 +1450,8 @@
             <span class="anchor-kcal">~200–275 kcal / 100g</span>
           </div>
           <p class="anchor-body">
-            Standard <strong>60g serving &approx; 165 kcal</strong>. Weigh out 50–75g portions on your kitchen scale so you can enjoy it with rice without silent oil/coconut creep.
+            Standard <strong>60g serving &approx; 165 kcal</strong>. 
+Weigh out 50–75g portions on your kitchen scale so you can enjoy it with rice without silent oil/coconut creep.
           </p>
         </div>
 
@@ -1440,7 +1461,8 @@
             <span class="anchor-kcal">~25–35 kcal / katori</span>
           </div>
           <p class="anchor-body">
-            0.7 to 1 katori adds huge meal volume and flavor to white rice or chicken meals for negligible calories.
+            0.7 to 1 katori adds huge 
+meal volume and flavor to white rice or chicken meals for negligible calories.
           </p>
         </div>
       </div>
@@ -1449,7 +1471,8 @@
     <!-- ======================================================================
          TAB 4: WARM-UP & COOL-DOWN (DAY-WISE)
          ====================================================================== -->
-    <section id="tab-warmup" class="tab-panel" role="tabpanel">
+    <section id="tab-warmup" 
+class="tab-panel" role="tabpanel">
       <!-- Built-in Stretch Hold Countdown Timer (30s / 40s / 45s) -->
       <div class="timer-card">
         <div class="timer-top">
@@ -1458,7 +1481,8 @@
             <div class="timer-status" id="stretchStatus">Stretch Hold Timer &bull; Audio chime on completion</div>
           </div>
           <div style="display: flex; gap: 8px;">
-            <button type="button" class="btn-ghost" id="stretchPauseBtn">Pause</button>
+            <button type="button" class="btn-ghost" 
+id="stretchPauseBtn">Pause</button>
             <button type="button" class="btn-ghost" id="stretchResetBtn">Reset</button>
           </div>
         </div>
@@ -1474,7 +1498,8 @@
           </button>
           <button type="button" class="preset-btn stretch-preset" data-seconds="45" data-label="45s Deep Hold">
             <span class="p-time">45s</span>
-            <span class="p-label">Deep Pelvic/Chest</span>
+            <span class="p-label">Deep 
+Pelvic/Chest</span>
           </button>
         </div>
       </div>
@@ -1483,7 +1508,8 @@
       <div class="day-pills" id="warmupDayPills">
         <button type="button" class="day-pill active" data-wday="day1">Day 1 (Mon: Legs &amp; Core)</button>
         <button type="button" class="day-pill" data-wday="day2">Day 2 (Tue: Pull &amp; Posture)</button>
-        <button type="button" class="day-pill" data-wday="day3">Day 3 (Wed: Push &amp; Core)</button>
+        <button type="button" 
+class="day-pill" data-wday="day3">Day 3 (Wed: Push &amp; Core)</button>
         <button type="button" class="day-pill" data-wday="day4">Day 4 (Thu: V-Taper &amp; Cond.)</button>
         <button type="button" class="day-pill" data-wday="walk">Fri–Sun (Walk &amp; Recovery)</button>
       </div>
@@ -1491,7 +1517,8 @@
       <!-- Warm-Up & Cool-Down Checklist Card -->
       <div class="card">
         <div class="card-header">
-          <h2 class="card-title" id="warmupDayTitle">Day 1 (Mon) — Legs &amp; Core Mobility</h2>
+          <h2 class="card-title" 
+id="warmupDayTitle">Day 1 (Mon) — Legs &amp; Core Mobility</h2>
           <button type="button" class="btn-ghost" id="resetWarmupBtn">Reset Day</button>
         </div>
 
@@ -1501,7 +1528,8 @@
   </div>
 
   <!-- ========================================================================
-       APPLICATION LOGIC & SAFE STORAGE ENGINE
+       APPLICATION LOGIC & SAFE 
+STORAGE ENGINE
        ======================================================================== -->
   <script>
     (function () {
@@ -1523,7 +1551,8 @@
           try {
             window.localStorage.setItem(key, value);
           } catch (e) {
-            memoryFallback[key] = value;
+            memoryFallback[key] = 
+value;
           }
         }
       };
@@ -1551,7 +1580,7 @@
       const STORAGE_KEYS = {
         THEME: 'recompos_v2_theme',
         HABITS: 'recompos_v2_habits',
-        EX_ROUNDS: 'recompos_v24_ex_rounds',
+        EX_ROUNDS: 'recompos_v25_ex_rounds',
         ACTIVE_DAY: 'recompos_v2_active_day',
         KITCHEN: 'recompos_v2_kitchen_prep',
         WARMUPS: 'recompos_v2_warmups',
@@ -1561,7 +1590,8 @@
       const HABIT_ITEMS = [
         { id: 'h_protein', text: 'Hit 125–135g Protein (Week 2 target)' },
         { id: 'h_cals', text: 'Stay within 1,900–2,000 kcal window' },
-        { id: 'h_steps', text: 'Hit 10,000 steps floor (12,000 steps bonus target)' },
+        { id: 'h_steps', text: 'Hit 10,000 
+steps floor (12,000 steps bonus target)' },
         { id: 'h_water', text: 'Drink 3.5L water + post-walk electrolytes (salt + lemon)' },
         { id: 'h_chafe', text: 'Inner-thigh comfort protocol: 6"–9" moisture-wicking compression trunks + barrier balm before morning walk' }
       ];
@@ -1577,7 +1607,8 @@
             { id: 'km_egg_white', name: 'Boiled Egg White', qty: '2', meta: '7.2g P • 0g F • 34 kcal' },
             { id: 'km_milk_oats', name: 'Milk (for Oats)', qty: '80 ml', meta: '2.6g P • 0g F • 48 kcal' },
             { id: 'km_coffee_milk', name: 'Coffee with Milk', qty: '100 ml', meta: '3.2g P • 0g F • 60 kcal' },
-            { id: 'km_whey', name: 'AIS Whey Scoop', qty: '10 g', meta: '6.0g P • 0.5g F • 38 kcal' },
+            { id: 'km_whey', name: 'AIS Whey Scoop', qty: '10 g', meta: '6.0g 
+P • 0.5g F • 38 kcal' },
             { id: 'km_pea', name: 'Nakpro Peas Protein', qty: '18 g', meta: '14.0g P • 0g F • 70 kcal' },
             { id: 'km_chia', name: 'Chia Seeds (Pre-soaked)', qty: '15 g', meta: '2.5g P • 5.3g F • 73 kcal' }
           ]
@@ -1598,7 +1629,8 @@
           title: 'Snack',
           subtotal: '40.8g P • 5.7g F • 246 kcal',
           items: [
-            { id: 'ks_soya', name: 'Soya Chunks', qty: '40 g', meta: '20.8g P • 5.2g F • 138 kcal' },
+            { id: 'ks_soya', name: 'Soya 
+Chunks', qty: '40 g', meta: '20.8g P • 5.2g F • 138 kcal' },
             { id: 'ks_pea', name: 'Nakpro Peas Protein', qty: '18 g', meta: '14.0g P • 0g F • 70 kcal' },
             { id: 'ks_whey', name: 'AIS Whey Scoop', qty: '10 g', meta: '6.0g P • 0.5g F • 38 kcal' }
           ]
@@ -1608,7 +1640,8 @@
           title: 'Dinner',
           subtotal: '3.8g P • 7.6g F • 164 kcal',
           items: [
-            { id: 'kd_chana', name: 'Chana', qty: '50 g', meta: '3.8g P • 7.6g F • 164 kcal' },
+            { id: 'kd_chana', name: 'Chana', qty: '50 g', meta: '3.8g P • 
+7.6g F • 164 kcal' },
             { id: 'kd_isabgol', name: 'Kapiva Isabgol (No-Raita Days Only)', qty: '5 g + 300 ml water', meta: '0g P • 4.0g F • 20 kcal', optional: true }
           ]
         }
@@ -1616,163 +1649,185 @@
 
       const WORKOUT_DAYS = {
         day1: {
-          title: 'Day 1 (Mon) — Legs & Core (3–4 Rounds)',
+          title: 'Day 1 (Mon) — Legs & Core (3 Strict Rounds • ~35 Mins)',
           exercises: [
             {
               id: 'd1_1',
-              name: '1. Wide-Stance Sumo Squats — 2×3 kg DBs',
-              reps: '15–20 reps',
+              name: '1. Wide-Stance 
+Sumo Squats — 2×3 kg DBs',
+              reps: '12–15 reps',
+              rounds: 3,
               focus: 'Inner thighs & glutes — hold DBs at chest height, lower for 3 seconds, and pause 1 second at the bottom.'
             },
             {
               id: 'd1_2',
               name: '2. Low-Anchor Romanian Deadlifts (RDLs) — Black Band',
               reps: '12–15 reps',
-              focus: 'Hamstrings & glutes — keep knees soft and back flat while pushing your hips straight back.'
+              rounds: 3,
+              focus: 'Hamstrings & glutes — keep knees soft and back flat while pushing your hips straight 
+back.'
             },
             {
               id: 'd1_3',
               name: '3. Supported Lying Leg Raises — Bodyweight',
-              reps: '12–15 slow reps',
+              reps: '10–12 slow reps',
+              rounds: 3,
               focus: 'Lower abs — place hands under glutes and stop lowering the instant your lower back starts lifting.'
             },
             {
               id: 'd1_4',
               name: '4. Standing Calf Raises — 2×3 kg DBs',
-              reps: '20–25 reps',
+              reps: '15–20 reps',
+              rounds: 3,
               focus: 'Calf endurance — drive onto your toes and pause 1 full second at the top of every rep.'
             },
             {
               id: 'd1_5',
               name: '5. Bird-Dogs — Bodyweight',
-              reps: '8–10 reps/side',
+              reps: '8 reps/side',
+              rounds: 3,
               focus: 'Lower-back & core balance — reach opposite arm and leg slowly with a 1-second pause without twisting your hips.'
             }
           ]
         },
         day2: {
-          title: 'Day 2 (Tue) — Pull, Posture & Forearms (3–4 Rounds)',
+          title: 'Day 2 (Tue) — Pull, Posture & Forearms (3 Strict Rounds • ~35 Mins)',
           exercises: [
             {
               id: 'd2_1',
               name: '1. Bent-Over Rear Delt Flyes — 2×3 kg DBs',
-              reps: '15–20 reps',
+              reps: '12–15 reps',
+              rounds: 3,
               focus: 'Rear shoulders & posture — keep chest proud and raise arms out slowly without swinging.'
             },
             {
               id: 'd2_2',
               name: '2. Mid-Anchor Face Pulls — Green Band',
-              reps: '15–20 reps',
+              reps: '15 reps',
+              rounds: 3,
               focus: 'Upper-back width & rotator cuff — pull handles toward your forehead with elbows high and thumbs pointing back.'
             },
             {
               id: 'd2_3',
               name: '3. Mid-Anchor Rows — Black or Blue Band',
               reps: '12–15 reps',
-              focus: 'Lat thickness & mid-back — pull handles to your lower ribs and squeeze your shoulder blades together for 1 second.'
+              rounds: 3,
+              focus: 'Lat thickness & mid-back — pull handles to your lower ribs and squeeze your 
+shoulder blades together for 1 second.'
             },
             {
               id: 'd2_4',
               name: '4. Strict Hammer Curls — 2×3 kg DBs',
-              reps: '15–20 reps',
+              reps: '12–15 reps',
+              rounds: 3,
               focus: 'Biceps & outer forearm — pin elbows to your ribs, lower for 3 seconds, and start with your left arm if alternating.'
             },
             {
               id: 'd2_5a',
-              name: '5a. Forearm Finisher: Low-Anchor Reverse Curls — Green Band',
-              reps: '15–20 reps',
-              rounds: 3,
+              name: '5a. Forearm Finisher: Low-Anchor Reverse 
+Curls — Green Band',
+              reps: '15 reps',
+              rounds: 2,
               isFinisher: true,
               focus: 'Upper-forearm ridge — grip palms down with elbows pinned and lower slowly for 2 seconds.'
             },
             {
               id: 'd2_5b',
               name: '5b. Forearm Finisher: Hand Gripper Squeezes',
-              reps: '12–20 reps/hand',
-              rounds: 3,
+              reps: '12–15 reps/hand',
+              rounds: 2,
               isFinisher: true,
-              focus: 'Crushing grip & inner forearm — start with your left hand first and hold each close for 1–2 seconds.'
+              focus: 'Crushing grip & inner forearm — start with your 
+left hand first and hold each close for 1–2 seconds.'
             }
           ]
         },
         day3: {
-          title: 'Day 3 (Wed) — Push & Deep Core (3–4 Rounds)',
+          title: 'Day 3 (Wed) — Push & Standing Core (3 Strict Rounds • ~35 Mins)',
           exercises: [
             {
               id: 'd3_1',
               name: '1. Mid-Anchor Chest Press — Black or Blue Band',
               reps: '12–15 reps',
-              focus: 'Mid-chest & pressing power — use a staggered stance and press forward without letting your ribs flare.'
+              rounds: 3,
+              focus: 'Mid-chest & pressing power — use a staggered stance 
+and press forward without letting your ribs flare.'
             },
             {
               id: 'd3_2',
               name: '2. Lateral Raises — 2×3 kg DBs',
-              reps: '15–20 reps',
+              reps: '12–15 reps',
+              rounds: 3,
               focus: 'Side-delt V-taper width — lift to shoulder height and lower under control for 3 seconds.'
             },
             {
               id: 'd3_3',
               name: '3. Standard Floor Push-Ups — Bodyweight',
-              reps: '10–15 reps',
+              reps: '8–12 reps',
+              rounds: 3,
               focus: 'Chest, front delts & core — keep your body in a rigid straight line from head to heels.'
             },
             {
               id: 'd3_4',
               name: '4. High-Anchor Tricep Pushdowns — Red or Blue Band',
-              reps: '15–20 reps',
+              reps: '12–15 reps',
+              rounds: 3,
               focus: 'Back-of-arm definition — pin elbows tight to your ribs and lock out your arms fully at the bottom.'
             },
             {
               id: 'd3_5',
-              name: '5. Weighted Dead Bugs — Single 3 kg DB',
-              reps: '8–10 reps/side',
-              focus: 'Deep abs & pelvic tilt — press your lower back flat into the floor while extending opposite arm and leg.'
+              name: '5. Mid-Anchor Pallof Press — Green Band',
+              reps: '10 reps/side',
+              rounds: 3,
+              focus: 'Deep abs & anti-rotation — stand sideways, press straight out from your chest, and resist twisting without gassing out on the floor.'
             },
             {
               id: 'd3_6',
-              name: '6. Side Plank — Bodyweight',
-              reps: '25–35 sec/side',
-              focus: 'Obliques & waist taper — start on your left side first and keep your hips lifted high.'
+              name: '6. Standing Side Bends — Single 3 kg DB',
+              reps: '12–15 reps/side',
+              rounds: 3,
+              focus: 'Obliques & waist 
+taper — bend strictly sideways toward your knee with zero shoulder-joint load.'
             }
           ]
         },
         day4: {
-          title: 'Day 4 (Thu) — Full-Body V-Taper & Conditioning (3–4 Rounds)',
+          title: 'Day 4 (Thu) — V-Taper & Conditioning (3 Strict Rounds • ~35 Mins)',
           exercises: [
             {
               id: 'd4_1',
               name: '1. Low-Anchor Overhead Shoulder Press — Red or Blue Band',
-              reps: '12–15 reps',
+              reps: '10–12 reps',
+              rounds: 3,
               focus: 'Overhead shoulder strength — squeeze glutes and brace abs so your lower back stays neutral.'
             },
             {
               id: 'd4_2',
               name: '2. Thrusters (Squat + Overhead Press) — 2×3 kg DBs',
-              reps: '12–15 reps',
+              reps: '10–12 reps',
+              rounds: 3,
               focus: 'Full-body calorie burn — use one smooth, continuous motion from the bottom of the squat to overhead lockout.'
             },
             {
               id: 'd4_3',
-              name: '3. High Plank Shoulder Taps — Bodyweight',
-              reps: '10–12 reps/side',
-              focus: 'Anti-rotation core stability — tap opposite shoulders slowly while keeping your hips completely still.'
-            },
-            {
-              id: 'd4_4',
-              name: '4. Front Raises — 2×3 kg DBs',
+              name: '3. Front Raises — 2×3 kg DBs',
               reps: '12 reps',
+              rounds: 3,
               focus: 'Front-delt cap endurance — lift straight to eye level without leaning back.'
             },
             {
-              id: 'd4_5',
-              name: '5. Overhead Carry — 2×3 kg DBs',
-              reps: '30–45 sec slow walk',
-              focus: 'Deep core & shoulder stability — keep biceps by your ears and ribs pulled down toward your beltline.'
+              id: 'd4_4',
+              name: '4. Overhead Carry — 2×3 kg DBs',
+              reps: '30 sec slow walk',
+              rounds: 3,
+              focus: 'Deep core & shoulder stability — keep biceps by your ears and ribs pulled down 
+toward your beltline.'
             },
             {
-              id: 'd4_6',
-              name: '6. Mid-Anchor Fast Punches — Yellow or Green Band',
-              reps: '30–40 sec',
+              id: 'd4_5',
+              name: '5. Mid-Anchor Fast Punches — Yellow or Green Band',
+              reps: '30 sec',
+              rounds: 3,
               focus: 'Heart rate & shoulder stamina — throw fast, crisp punches while keeping your core braced.'
             }
           ]
@@ -1789,17 +1844,20 @@
           warmupLabel: 'Warm-Up (4–5 mins)',
           warmup: [
             { id: 'wm_m1', name: '1. Leg Swings Front-to-Back', reps: '10 / leg', focus: 'Dynamic hip-flexor & hamstring mobilization' },
-            { id: 'wm_m2', name: '2. Hip Circles & Bodyweight Sumo Squats', reps: '10 reps', focus: 'Opens adductors & preps wide squat groove' },
+            { id: 'wm_m2', name: '2. Hip Circles & Bodyweight Sumo Squats', reps: '10 reps', focus: 'Opens 
+adductors & preps wide squat groove' },
             { id: 'wm_m3', name: '3. Dead Bug Heel Taps', reps: '6 / side', focus: 'Wakes up deep lower abs for supported leg raises' },
             { id: 'wm_m4', name: '4. Ankle Rolls & Calf Pumps', reps: '30 sec', focus: 'Lubricates ankles & Achilles before squats & calf raises' },
-            { id: 'wm_m5', name: '5. Brisk March + Bodyweight Hip Hinges (Good Mornings)', reps: '20s + 10 reps', focus: 'Warms up hamstrings & glutes specifically for heavy Black-band RDLs' }
+            { id: 'wm_m5', name: '5. Brisk March + Bodyweight Hip Hinges', reps: '20s + 10 reps', focus: 'Primes hamstrings & glutes for Black-band RDLs' }
           ],
-          cooldownLabel: 'Cool-Down (4–5 mins)',
+          cooldownLabel: 'Cool-Down 
+(4–5 mins)',
           cooldown: [
             { id: 'cd_m1', name: '1. Kneeling Hip-Flexor Stretch', reps: '45s / side', focus: 'Directly relieves hip flexors after supported leg raises' },
             { id: 'cd_m2', name: '2. Seated Adductor Butterfly Stretch', reps: '45 sec', focus: 'Releases inner-thigh tension after sumo squats' },
             { id: 'cd_m3', name: '3. Seated Hamstring Stretch', reps: '40s / side', focus: 'Decompresses posterior chain after leg work' },
-            { id: 'cd_m4', name: '4. Standing Quad Stretch', reps: '30s / side', focus: 'Releases front-thigh tension after squats' },
+            { id: 'cd_m4', name: '4. Standing Quad Stretch', reps: '30s / side', focus: 'Releases front-thigh 
+tension after squats' },
             { id: 'cd_m5', name: '5. Wall Calf Stretch', reps: '30s / side', focus: 'Prevents calf tightness ahead of daily 10k–12k steps' }
           ]
         },
@@ -1813,12 +1871,14 @@
             { id: 'wm_w4', name: '4. Wrist & Forearm Circles', reps: '20 sec', focus: 'Preps grip for towel rows & hammer curls' },
             { id: 'wm_w5', name: '5. Inchworm Walkouts', reps: '6 reps', focus: 'Full-body posterior chain & core warm-up' }
           ],
-          cooldownLabel: 'Cool-Down (4–5 mins)',
+          cooldownLabel: 'Cool-Down 
+(4–5 mins)',
           cooldown: [
             { id: 'cd_w1', name: '1. Doorframe Lat Hang / Single-Arm Lat Stretch', reps: '40s / side', focus: 'Lengthens lats after rows & face pulls' },
             { id: 'cd_w2', name: '2. Cross-Body Rear-Delt Stretch', reps: '30s / side', focus: 'Releases posterior shoulder tension' },
             { id: 'cd_w3', name: '3. Chin Tucks & Upper-Trap Neck Stretch', reps: '30s / side', focus: 'Relieves desk/SRE neck tightness & improves posture' },
-            { id: 'cd_w4', name: '4. Wall Bicep & Forearm Stretch', reps: '30s / side', focus: 'Press palm & fingers flat at shoulder height with straight arm to stretch biceps & forearm flexors after hand gripper & reverse curls' },
+            { id: 'cd_w4', name: '4. Wall Bicep & Forearm Flexor Stretch', 
+reps: '30s / side', focus: 'Opens biceps & forearms after hammer curls and gripper work' },
             { id: 'cd_w5', name: '5. Kneeling Hip-Flexor Stretch', reps: '30s / side', focus: 'Daily pelvic alignment maintenance' }
           ]
         },
@@ -1826,7 +1886,8 @@
           title: 'Day 3 (Wed) — Push & Deep Core Warm-Up & Cool-Down',
           warmupLabel: 'Warm-Up (4–5 mins)',
           warmup: [
-            { id: 'wm_t1', name: '1. Arm Circles Forward / Backward', reps: '20s each', focus: 'Warms shoulder joint capsule' },
+            { id: 'wm_t1', name: '1. Arm Circles Forward / Backward', reps: '20s each', focus: 'Warms shoulder 
+joint capsule' },
             { id: 'wm_t2', name: '2. Band Pull-Aparts or Scapular Wall Slides', reps: '12 reps', focus: 'Activates mid-traps & stabilizes shoulder blades' },
             { id: 'wm_t3', name: '3. Cat-Cow Spinal Mobility', reps: '8 slow cycles', focus: 'Mobilizes thoracic & lumbar spine' },
             { id: 'wm_t4', name: '4. Incline Scapular Push-Ups', reps: '10 reps', focus: 'Primes serratus & chest for pressing' },
@@ -1837,7 +1898,8 @@
             { id: 'cd_t1', name: '1. Doorway Chest & Front-Delt Stretch', reps: '45s / side', focus: 'Opens tight pecs & prevents rounded shoulders' },
             { id: 'cd_t2', name: '2. Overhead Tricep Stretch', reps: '30s / side', focus: 'Releases long head of triceps' },
             { id: 'cd_t3', name: "3. Child's Pose with Lat Reach", reps: '45 sec', focus: 'Decompresses upper back & shoulders' },
-            { id: 'cd_t4', name: '4. Cobra / Prone Abdominal Stretch', reps: '30 sec', focus: 'Gentle anterior core lengthening' },
+            { id: 'cd_t4', name: '4. Cobra / 
+Prone Abdominal Stretch', reps: '30 sec', focus: 'Gentle anterior core lengthening' },
             { id: 'cd_t5', name: '5. Deep Diaphragmatic Breathing (lying flat)', reps: '5 breaths', focus: 'Down-regulates heart rate & locks ribcage down' }
           ]
         },
@@ -1845,17 +1907,20 @@
           title: 'Day 4 (Thu) — Full-Body V-Taper Warm-Up & Cool-Down',
           warmupLabel: 'Warm-Up (4–5 mins)',
           warmup: [
-            { id: 'wm_th1', name: '1. Jumping Jacks or Brisk March', reps: '45 sec', focus: 'Elevates heart rate & blood flow' },
-            { id: 'wm_th2', name: '2. Bodyweight Squat-to-Stand with Thoracic Reach (or Kneeling Open Books)', reps: '6–8 reps', focus: 'Opens hips, hamstrings, and upper back without lunging before Thrusters & Overhead Presses' },
+            { id: 'wm_th1', name: '1. Jumping Jacks or Brisk March', 
+reps: '45 sec', focus: 'Elevates heart rate & blood flow' },
+            { id: 'wm_th2', name: '2. Squat-to-Stand with Thoracic Reach', reps: '6 / side', focus: 'Opens hips, hamstrings, and upper back without knee-straining lunges' },
             { id: 'wm_th3', name: '3. Bodyweight Good Mornings / Hip Hinges', reps: '10 reps', focus: 'Primes hips & lower back for thrusters' },
             { id: 'wm_th4', name: '4. Arm Circles + Shoulder Rotations', reps: '30 sec', focus: 'Prepares delts for overhead press & fast punches' },
-            { id: 'wm_th5', name: '5. Bodyweight Air Squats', reps: '10 reps', focus: 'Grooves full squat depth before thrusters' }
+            { id: 'wm_th5', name: '5. Bodyweight Air Squats', reps: '10 
+reps', focus: 'Grooves full squat depth before thrusters' }
           ],
           cooldownLabel: 'Cool-Down (4–5 mins)',
           cooldown: [
             { id: 'cd_th1', name: "1. Child's Pose Side-to-Side Reach", reps: '45 sec', focus: 'Stretches lats, obliques, and lower back' },
             { id: 'cd_th2', name: '2. Seated Figure-4 Glute Stretch', reps: '40s / side', focus: 'Deep glute & piriformis release' },
-            { id: 'cd_th3', name: '3. Doorway Chest Stretch', reps: '30s / side', focus: 'Opens chest & front shoulders after punches/thrusters' },
+            { id: 'cd_th3', name: '3. Doorway Chest Stretch', reps: '30s / side', focus: 'Opens chest & front shoulders after punches/
+thrusters' },
             { id: 'cd_th4', name: '4. Lying Spinal Twist', reps: '35s / side', focus: 'Decompresses spine & obliques after core work' },
             { id: 'cd_th5', name: '5. Standing Forward Fold Hamstring Release', reps: '40 sec', focus: 'Full-body parasympathetic cool-down' }
           ]
@@ -1867,7 +1932,8 @@
             { id: 'wm_wk1', name: '1. Apply Vaseline / Coconut Oil Barrier + 6–9" Compression Trunks', reps: 'Checklist', focus: 'Eliminates inner-thigh friction during 10k–12k daily steps' },
             { id: 'wm_wk2', name: '2. Ankle Circles & Calf Raises', reps: '15 reps', focus: 'Prevents shin splints & Achilles stiffness' },
             { id: 'wm_wk3', name: '3. Hip Swings', reps: '10 / leg', focus: 'Opens stride length smoothly' },
-            { id: 'wm_wk4', name: '4. Easy Conversational Pace Start', reps: 'First 3 mins', focus: 'Gradual ramp before settling into ~130 BPM brisk pace' }
+            { id: 'wm_wk4', name: '4. Easy Conversational Pace Start', reps: 'First 3 mins', focus: 'Gradual ramp before settling into ~130 BPM 
+brisk pace' }
           ],
           cooldownLabel: 'Post-Walk Cool-Down (4 mins)',
           cooldown: [
@@ -1897,7 +1963,8 @@
           const AudioCtx = window.AudioContext || window.webkitAudioContext;
           if (!AudioCtx) return;
           const ctx = new AudioCtx();
-          const notes = [880, 880, 1174.66];
+          const notes = [880, 880, 
+1174.66];
           notes.forEach((freq, i) => {
             const osc = ctx.createOscillator();
             const gain = ctx.createGain();
@@ -1930,7 +1997,8 @@
 
       function applyTheme(mode) {
         if (mode === 'light') {
-          document.documentElement.classList.add('light');
+          
+document.documentElement.classList.add('light');
           document.documentElement.classList.remove('dark');
           themeIcon.textContent = '🌙';
           themeLabel.textContent = 'Dark';
@@ -1939,7 +2007,8 @@
           document.documentElement.classList.remove('light');
           themeIcon.textContent = '☀️';
           themeLabel.textContent = 'Light';
-        }
+        
+}
         saveJSON(STORAGE_KEYS.THEME, mode);
       }
 
@@ -1948,7 +2017,8 @@
       themeToggle.addEventListener('click', () => {
         const isLight = document.documentElement.classList.contains('light');
         applyTheme(isLight ? 'dark' : 'light');
-      });
+      
+});
 
       /* ----------------------------------------------------------------------
          4. 4-TAB SWITCHING
@@ -1958,7 +2028,8 @@
 
       tabBtns.forEach((btn) => {
         btn.addEventListener('click', () => {
-          const target = btn.getAttribute('data-tab');
+          const target = 
+btn.getAttribute('data-tab');
           tabBtns.forEach((b) => {
             b.classList.remove('active');
             b.setAttribute('aria-selected', 'false');
@@ -1978,7 +2049,8 @@
       let habitState = loadJSON(STORAGE_KEYS.HABITS, {});
       const habitListEl = document.getElementById('habitList');
       const habitBarFill = document.getElementById('habitBarFill');
-      const habitCountText = document.getElementById('habitCountText');
+      const habitCountText = 
+document.getElementById('habitCountText');
 
       function renderHabits() {
         habitListEl.innerHTML = '';
@@ -1990,7 +2062,8 @@
 
           const row = document.createElement('div');
           row.className = `habit-item clickable${isChecked ? ' is-checked' : ''}`;
-          row.setAttribute('role', 'checkbox');
+          row.setAttribute('role', 
+'checkbox');
           row.setAttribute('aria-checked', String(isChecked));
           row.setAttribute('tabindex', '0');
 
@@ -2001,7 +2074,8 @@
 
           const toggle = () => {
             habitState[item.id] = !Boolean(habitState[item.id]);
-            saveJSON(STORAGE_KEYS.HABITS, habitState);
+            saveJSON(STORAGE_KEYS.HABITS, 
+habitState);
             renderHabits();
             if (habitState[item.id]) showToast('Habit logged ✓');
           };
@@ -2014,7 +2088,8 @@
             }
           });
 
-          habitListEl.appendChild(row);
+          
+habitListEl.appendChild(row);
         });
 
         const pct = (completed / HABIT_ITEMS.length) * 100;
@@ -2024,7 +2099,8 @@
 
       document.getElementById('resetHabitsBtn').addEventListener('click', () => {
         habitState = {};
-        saveJSON(STORAGE_KEYS.HABITS, habitState);
+        
+saveJSON(STORAGE_KEYS.HABITS, habitState);
         renderHabits();
         showToast('Daily habits reset');
       });
@@ -2034,10 +2110,11 @@
       /* ----------------------------------------------------------------------
          6. TAB 2: WEB AUDIO CIRCUIT REST TIMER
          ---------------------------------------------------------------------- */
-      let timerRemaining = 20;
+      let timerRemaining = 30;
       let timerInterval = null;
       let timerRunning = false;
-      let currentPresetLabel = 'Transition Rest';
+      let currentPresetLabel = 'Transition 
+Rest';
 
       const timerDisplay = document.getElementById('timerDisplay');
       const timerStatus = document.getElementById('timerStatus');
@@ -2045,7 +2122,8 @@
       const timerStopBtn = document.getElementById('timerStopBtn');
 
       function updateTimerUI(stateClass) {
-        timerDisplay.textContent = formatTime(timerRemaining);
+        timerDisplay.textContent = 
+formatTime(timerRemaining);
         timerDisplay.className = `timer-display${stateClass ? ' ' + stateClass : ''}`;
       }
 
@@ -2058,7 +2136,8 @@
         timerStatus.textContent = `Running: ${currentPresetLabel}`;
         updateTimerUI('running');
 
-        timerInterval = setInterval(() => {
+        timerInterval = setInterval(() 
+=> {
           timerRemaining--;
           if (timerRemaining <= 0) {
             timerRemaining = 0;
@@ -2073,7 +2152,8 @@
         }, 1000);
       }
 
-      document.querySelectorAll('#tab-circuits .preset-btn').forEach((btn) => {
+      
+document.querySelectorAll('#tab-circuits .preset-btn').forEach((btn) => {
         btn.addEventListener('click', () => {
           const secs = parseInt(btn.getAttribute('data-seconds'), 10);
           const lbl = btn.getAttribute('data-label');
@@ -2082,7 +2162,8 @@
       });
 
       timerPauseBtn.addEventListener('click', () => {
-        if (timerRemaining <= 0) return;
+        if (timerRemaining <= 0) 
+return;
         if (timerRunning) {
           clearInterval(timerInterval);
           timerRunning = false;
@@ -2095,9 +2176,10 @@
       });
 
       timerStopBtn.addEventListener('click', () => {
-        clearInterval(timerInterval);
+        
+clearInterval(timerInterval);
         timerRunning = false;
-        timerRemaining = 20;
+        timerRemaining = 30;
         timerPauseBtn.textContent = 'Pause';
         timerStatus.textContent = 'Ready • Web Audio beep enabled';
         updateTimerUI('');
@@ -2106,7 +2188,8 @@
       /* ----------------------------------------------------------------------
          7. TAB 2: 4-DAY WORKOUT SELECTOR & PER-WORKOUT ROUND TICKS
          ---------------------------------------------------------------------- */
-      let exRoundsState = loadJSON(STORAGE_KEYS.EX_ROUNDS, {});
+      let exRoundsState = 
+loadJSON(STORAGE_KEYS.EX_ROUNDS, {});
       let activeDay = loadJSON(STORAGE_KEYS.ACTIVE_DAY, 'day1');
 
       const dayPills = document.querySelectorAll('#dayPills .day-pill');
@@ -2125,7 +2208,8 @@
         activeDay = dayKey;
         saveJSON(STORAGE_KEYS.ACTIVE_DAY, dayKey);
 
-        dayPills.forEach((pill) => {
+        dayPills.forEach((pill) => 
+{
           pill.classList.toggle('active', pill.getAttribute('data-day') === dayKey);
         });
 
@@ -2136,7 +2220,8 @@
           resetWorkoutBtn.style.display = 'none';
           workoutContainer.innerHTML = `
             <div class="recovery-box">
-              <h3>🚶 Active Recovery &amp; Joint Reset (Fri–Sun)</h3>
+              <h3>🚶 Active Recovery 
+&amp; Joint Reset (Fri–Sun)</h3>
               <p>Zero lifting circuits. Keep your <strong>10,000–12,000 daily steps</strong> active with brisk morning walks (~130 BPM), follow your Warm-Up &amp; Cool-Down tab protocol, hit your 1,900–2,000 kcal nutrition window, and let muscles repair for Monday's Legs &amp; Core session.</p>
             </div>
           `;
@@ -2144,17 +2229,19 @@
         }
 
         resetWorkoutBtn.style.display = 'inline-block';
-        workoutContainer.innerHTML = '';
+        workoutContainer.innerHTML = 
+'';
 
         const list = document.createElement('div');
         list.className = 'exercise-list';
 
         dayObj.exercises.forEach((ex) => {
-          const totalRounds = ex.rounds || 4;
+          const totalRounds = ex.rounds || 3;
           const roundKeys = totalRounds === 3 ? ['r1', 'r2', 'r3'] : ['r1', 'r2', 'r3', 'r4'];
           const rObj = getExRoundObj(ex.id);
           const tickedCount = roundKeys.filter((k) => Boolean(rObj[k])).length;
-          const allDone = tickedCount === totalRounds;
+          const allDone = tickedCount 
+=== totalRounds;
 
           const row = document.createElement('div');
           row.className = `ex-row${ex.isFinisher ? ' finisher-row' : ''}${allDone ? ' is-checked' : ''}`;
@@ -2163,7 +2250,8 @@
             <button type="button" class="ex-master-toggle clickable" aria-label="Toggle all ${totalRounds} rounds for ${ex.name}" title="Tap to toggle all ${totalRounds} rounds">
               <span class="check-box-ui">✓</span>
             </button>
-            <div class="ex-main">
+            <div 
+class="ex-main">
               <div class="ex-top">
                 <span class="ex-name">${ex.name}</span>
                 <div class="ex-badges">
@@ -2173,7 +2261,8 @@
               </div>
               <div class="ex-focus">Focus: ${ex.focus}</div>
               <div class="ex-rounds-row${totalRounds === 3 ? ' rounds-3' : ''}"></div>
-            </div>
+            
+</div>
           `;
 
           const masterBtn = row.querySelector('.ex-master-toggle');
@@ -2185,7 +2274,8 @@
             exRoundsState[ex.id] = rObj;
             saveJSON(STORAGE_KEYS.EX_ROUNDS, exRoundsState);
             renderWorkoutDay(dayKey);
-            if (targetState) showToast(`All ${totalRounds} rounds ticked ✓`);
+            if (targetState) 
+showToast(`All ${totalRounds} rounds ticked ✓`);
           });
 
           const roundsRow = row.querySelector('.ex-rounds-row');
@@ -2195,7 +2285,8 @@
             const rBtn = document.createElement('button');
             rBtn.type = 'button';
             rBtn.className = `ex-round-btn clickable${isRoundTicked ? ' is-checked' : ''}`;
-            rBtn.setAttribute('aria-pressed', String(isRoundTicked));
+            
+rBtn.setAttribute('aria-pressed', String(isRoundTicked));
             rBtn.innerHTML = `
               <span class="ex-round-box">✓</span>
               <span>${rLabel}</span>
@@ -2205,7 +2296,8 @@
               rObj[rKey] = !Boolean(rObj[rKey]);
               exRoundsState[ex.id] = rObj;
               saveJSON(STORAGE_KEYS.EX_ROUNDS, exRoundsState);
-              renderWorkoutDay(dayKey);
+              
+renderWorkoutDay(dayKey);
               if (rObj[rKey]) {
                 showToast(`${rLabel} ticked ✓`);
               }
@@ -2229,7 +2321,8 @@
       resetWorkoutBtn.addEventListener('click', () => {
         const dayObj = WORKOUT_DAYS[activeDay];
         if (dayObj && dayObj.exercises) {
-          dayObj.exercises.forEach((ex) => {
+          dayObj.exercises.forEach((ex) => 
+{
             delete exRoundsState[ex.id];
           });
           saveJSON(STORAGE_KEYS.EX_ROUNDS, exRoundsState);
@@ -2241,13 +2334,15 @@
       renderWorkoutDay(activeDay);
 
       /* ----------------------------------------------------------------------
-         8. TAB 3: KITCHEN SESSION-WISE CHECKLIST & CHICKEN CALCULATOR
+         8. TAB 3: KITCHEN SESSION-WISE CHECKLIST & CHICKEN 
+CALCULATOR
          ---------------------------------------------------------------------- */
       let kitchenState = loadJSON(STORAGE_KEYS.KITCHEN, {});
       const kitchenSessionsContainer = document.getElementById('kitchenSessionsContainer');
       const kitchenProgressBadge = document.getElementById('kitchenProgressBadge');
       const kitchenBarFill = document.getElementById('kitchenBarFill');
-      const kitchenPercentText = document.getElementById('kitchenPercentText');
+      const kitchenPercentText = 
+document.getElementById('kitchenPercentText');
 
       function renderKitchenSessions() {
         kitchenSessionsContainer.innerHTML = '';
@@ -2269,7 +2364,8 @@
           session.items.forEach((item) => {
             const isChecked = Boolean(kitchenState[item.id]);
             if (!item.optional) {
-              coreTotal++;
+              
+coreTotal++;
               if (isChecked) coreDone++;
             }
 
@@ -2280,7 +2376,8 @@
             row.setAttribute('tabindex', '0');
 
             row.innerHTML = `
-              <span class="check-box-ui">✓</span>
+              <span 
+class="check-box-ui">✓</span>
               <div class="k-item-info">
                 <span class="k-item-name">${item.name}</span>
                 <div class="k-item-right">
@@ -2292,7 +2389,8 @@
 
             const toggleItem = () => {
               kitchenState[item.id] = !Boolean(kitchenState[item.id]);
-              saveJSON(STORAGE_KEYS.KITCHEN, kitchenState);
+              saveJSON(STORAGE_KEYS.KITCHEN, 
+kitchenState);
               renderKitchenSessions();
               if (kitchenState[item.id]) showToast(`${item.name} prepped ✓`);
             };
@@ -2314,7 +2412,8 @@
         const pct = coreTotal > 0 ? Math.round((coreDone / coreTotal) * 100) : 0;
         kitchenProgressBadge.textContent = `${coreDone} / ${coreTotal} Prepped`;
         kitchenBarFill.style.width = `${pct}%`;
-        kitchenPercentText.textContent = `${pct}%`;
+        
+kitchenPercentText.textContent = `${pct}%`;
       }
 
       document.getElementById('resetKitchenBtn').addEventListener('click', () => {
@@ -2334,7 +2433,8 @@
       const cookedInput = document.getElementById('cookedInput');
       const rawInput = document.getElementById('rawInput');
       const resRaw = document.getElementById('resRaw');
-      const resKcal = document.getElementById('resKcal');
+      const resKcal = 
+document.getElementById('resKcal');
       const resProtein = document.getElementById('resProtein');
 
       function updateChickenCalc(source) {
@@ -2344,7 +2444,8 @@
           rawGrams = Math.round(cooked / SHRINK_RATIO);
           rawInput.value = rawGrams;
         } else if (source === 'raw') {
-          rawGrams = Math.max(0, parseFloat(rawInput.value) || 0);
+          rawGrams = Math.max(0, 
+parseFloat(rawInput.value) || 0);
           cookedInput.value = Math.round(rawGrams * SHRINK_RATIO);
         } else {
           rawGrams = Math.max(0, parseFloat(rawInput.value) || 0);
@@ -2354,7 +2455,8 @@
         const protPerGram = cutType === 'breast' ? (50 / 220) : (47 / 220);
 
         resRaw.textContent = `${rawGrams} g`;
-        resKcal.textContent = `${Math.round(rawGrams * kcalPerGram)} kcal`;
+        resKcal.textContent = `${Math.round(rawGrams * 
+kcalPerGram)} kcal`;
         resProtein.textContent = `${(rawGrams * protPerGram).toFixed(1)} g`;
       }
 
@@ -2367,7 +2469,8 @@
         });
       });
 
-      cookedInput.addEventListener('input', () => updateChickenCalc('cooked'));
+      
+cookedInput.addEventListener('input', () => updateChickenCalc('cooked'));
       rawInput.addEventListener('input', () => updateChickenCalc('raw'));
       updateChickenCalc('raw');
 
@@ -2386,7 +2489,8 @@
 
       function updateStretchUI(stateClass) {
         stretchDisplay.textContent = formatTime(stretchRemaining);
-        stretchDisplay.className = `timer-display${stateClass ? ' ' + stateClass : ''}`;
+        stretchDisplay.className = `timer-display${stateClass ? ' ' + 
+stateClass : ''}`;
       }
 
       function startStretchTimer(seconds, label) {
@@ -2413,7 +2517,8 @@
         }, 1000);
       }
 
-      document.querySelectorAll('.stretch-preset').forEach((btn) => {
+      document.querySelectorAll('.stretch-preset').forEach((btn) => 
+{
         btn.addEventListener('click', () => {
           const secs = parseInt(btn.getAttribute('data-seconds'), 10);
           const lbl = btn.getAttribute('data-label');
@@ -2511,7 +2616,8 @@
         const wuTag = document.createElement('div');
         wuTag.className = 'phase-tag warmup';
         wuTag.textContent = `🔥 ${dayObj.warmupLabel}`;
-        warmupContainer.appendChild(wuTag);
+        warmupContainer.appendChil
+d(wuTag);
         warmupContainer.appendChild(buildMobilityList(dayObj.warmup, dayKey));
 
         // Spacer
@@ -2541,7 +2647,8 @@
           });
           saveJSON(STORAGE_KEYS.WARMUPS, warmupState);
           renderWarmupDay(activeWDay);
-          showToast('Warm-up & cool-down reset');
+          showToast('Warm-up & 
+cool-down reset');
         }
       });
 
