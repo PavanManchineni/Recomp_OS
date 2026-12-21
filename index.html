@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>RecompOS v3.0 — Pavan's Body Recomposition Operating System</title>
+  <title>RecompOS v3.5 — Pavan's Body Recomposition Operating System</title>
   <!-- Google Fonts: Inter & JetBrains Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -66,9 +66,6 @@
       --shadow-card: 0 8px 20px -4px rgba(15, 23, 42, 0.08);
     }
 
-    /* ==========================================================================
-       BASE RESET & TOUCH-FRIENDLY INTERACTION
-       ========================================================================== */
     * {
       box-sizing: border-box;
       margin: 0;
@@ -104,9 +101,6 @@
       padding: 16px;
     }
 
-    /* ==========================================================================
-       HEADER & SKELETAL MUSCLE CARD
-       ========================================================================== */
     header {
       display: flex;
       align-items: flex-start;
@@ -220,9 +214,6 @@
       background: var(--accent-soft);
     }
 
-    /* ==========================================================================
-       4-TAB NAVIGATION (Sticky Mobile Bottom + Top Desktop)
-       ========================================================================== */
     .tab-nav {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
@@ -297,9 +288,6 @@
       to { opacity: 1; transform: translateY(0); }
     }
 
-    /* ==========================================================================
-       CARDS, SECTION HEADERS & BUTTONS
-       ========================================================================== */
     .card {
       background: var(--bg-surface);
       border: 1px solid var(--border-color);
@@ -344,9 +332,6 @@
       color: var(--text-primary);
     }
 
-    /* ==========================================================================
-       CUSTOM CHECKBOX BOX (Cross-Browser Clickable)
-       ========================================================================== */
     .check-box-ui {
       width: 22px;
       height: 22px;
@@ -370,9 +355,6 @@
       color: #ffffff;
     }
 
-    /* ==========================================================================
-       TAB 1: NUTRITION TARGETS & HABIT CHECKLIST
-       ========================================================================== */
     .macro-targets-grid {
       display: grid;
       grid-template-columns: 1fr;
@@ -449,7 +431,6 @@
       font-weight: 700;
     }
 
-    /* Checklist */
     .checklist-progress {
       display: flex;
       align-items: center;
@@ -506,9 +487,6 @@
       color: var(--text-secondary);
     }
 
-    /* ==========================================================================
-       TAB 2 & TAB 4: TIMERS, PER-EXERCISE R1-R3 ROUNDS & 2x/WK SPLITS
-       ========================================================================== */
     .timer-card {
       background: linear-gradient(145deg, var(--bg-surface) 20%, var(--bg-elevated) 100%);
       border: 1px solid var(--border-highlight);
@@ -630,7 +608,6 @@
       color: #ffffff;
     }
 
-    /* Exercise Cards / Per-Workout R1 - R3 Checkboxes */
     .exercise-list {
       display: flex;
       flex-direction: column;
@@ -744,7 +721,6 @@
       margin-top: 4px;
     }
 
-    /* Per-Exercise Round Ticks */
     .ex-rounds-row {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -828,7 +804,6 @@
       margin: 0 auto;
     }
 
-    /* Warmup / Cooldown Section Subheaders */
     .phase-tag {
       display: inline-flex;
       align-items: center;
@@ -852,9 +827,6 @@
       color: var(--purple);
     }
 
-    /* ==========================================================================
-       TAB 3: KITCHEN SESSION PREP CHECKLIST & CALCULATOR
-       ========================================================================== */
     .kitchen-summary-strip {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -1132,7 +1104,6 @@
       line-height: 1.45;
     }
 
-    /* Toast Notification */
     .toast {
       position: fixed;
       top: 16px;
@@ -1162,14 +1133,11 @@
   <div id="toast" class="toast">Saved</div>
 
   <div class="container">
-    <!-- ======================================================================
-         1. HEADER & SKELETAL MUSCLE CARD
-         ====================================================================== -->
     <header>
       <div>
         <div class="brand-title">
-          <h1>RecompOS v3.0</h1>
-          <span class="version-badge">2×/WK UPPER/LOWER</span>
+          <h1>RecompOS v3.5</h1>
+          <span class="version-badge">DB + BAND HYBRID</span>
         </div>
         <p class="subtitle">Body Recomposition &amp; Anti-DOMS Circuit OS &bull; 6'0" &bull; 26M</p>
       </div>
@@ -1183,22 +1151,19 @@
       <div class="metric-card">
         <span class="metric-label">Current Weight</span>
         <div class="metric-value-group">
-          <span class="metric-value">86.0 kg</span>
-          <span class="metric-sub">-0.6 kg</span>
+          <span class="metric-value">85.1 kg</span>
+          <span class="metric-sub">-1.9 kg</span>
         </div>
       </div>
       <div class="metric-card">
-        <span class="metric-label">Skeletal Muscle</span>
+        <span class="metric-label">Goal Weight</span>
         <div class="metric-value-group">
-          <span class="metric-value">32.3 kg</span>
-          <span class="metric-sub">Protected</span>
+          <span class="metric-value">80.0 kg</span>
+          <span class="metric-sub">5.1 kg left</span>
         </div>
       </div>
     </section>
 
-    <!-- ======================================================================
-         4-TAB NAVIGATION BAR
-         ====================================================================== -->
     <nav class="tab-nav" role="tablist" aria-label="RecompOS Sections">
       <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-tab="tab-daily">
         <span>📋</span>
@@ -1218,9 +1183,6 @@
       </button>
     </nav>
 
-    <!-- ======================================================================
-         TAB 1: DAILY PROTOCOL & HABIT CHECKLISTS
-         ====================================================================== -->
     <main id="tab-daily" class="tab-panel active" role="tabpanel">
       <div class="card">
         <div class="card-header">
@@ -1290,11 +1252,7 @@
       </div>
     </main>
 
-    <!-- ======================================================================
-         TAB 2: 2x/WEEK UPPER/LOWER CIRCUIT SPLIT + PER-WORKOUT ROUNDS + REST TIMER
-         ====================================================================== -->
     <section id="tab-circuits" class="tab-panel" role="tabpanel">
-      <!-- Built-in Audio Rest Timer -->
       <div class="timer-card">
         <div class="timer-top">
           <div>
@@ -1324,10 +1282,9 @@
       </div>
 
       <div class="split-banner">
-        <strong>Anti-DOMS 2×/Week Split:</strong> Every muscle group is trained <strong>twice per week</strong> (Mon/Thu Lower, Tue/Fri Upper) with controlled per-session volume so you build muscle faster without 7-day soreness spikes. <strong>RDL Rule:</strong> Stop 6–10 inches above the floor (mid-shin) — never touch DBs to the floor between reps.
+        <strong>Best Tool Per Muscle (v3.5):</strong> Uses <strong>Dumbbells</strong> where constant gravity load &amp; deep stretch win (<strong>Chest Press, Overhead Press, Squats, RDLs, Lateral Raises, Hammer Curls</strong>) and <strong>Bands</strong> where peak tension wins (<strong>Rows, Lat Pulldowns, Face Pulls, Tricep Pushdowns</strong>). Zero lunges &amp; zero duplicate warm-up squats.
       </div>
 
-      <!-- Day Selector Pills -->
       <div class="day-pills" id="dayPills">
         <button type="button" class="day-pill active" data-day="day1">Mon: Lower &amp; Core A</button>
         <button type="button" class="day-pill" data-day="day2">Tue: Upper Body A</button>
@@ -1336,7 +1293,6 @@
         <button type="button" class="day-pill" data-day="rest">Wed &amp; Sat–Sun (Recovery)</button>
       </div>
 
-      <!-- Exercise Card -->
       <div class="card">
         <div class="card-header">
           <h2 class="card-title" id="workoutDayTitle">Day 1 (Mon) — Lower Body &amp; Core A</h2>
@@ -1347,11 +1303,7 @@
       </div>
     </section>
 
-    <!-- ======================================================================
-         TAB 3: KITCHEN SESSION PREP CHECKLIST & MACRO CALCULATOR
-         ====================================================================== -->
     <section id="tab-kitchen" class="tab-panel" role="tabpanel">
-      <!-- Session-Wise Kitchen Prep Checklist -->
       <div class="card">
         <div class="card-header">
           <h2 class="card-title">🥗 Daily Session-Wise Kitchen Checklist</h2>
@@ -1391,7 +1343,6 @@
         <div id="kitchenSessionsContainer"></div>
       </div>
 
-      <!-- Air-Fryer Chicken Calculator -->
       <div class="card">
         <div class="card-header">
           <h2 class="card-title">🍗 Air-Fryer Chicken Raw &harr; Cooked Converter</h2>
@@ -1433,7 +1384,6 @@
         </p>
       </div>
 
-      <!-- Indian Meal Anchors -->
       <div class="card">
         <div class="card-header">
           <h2 class="card-title">🍛 Indian Meal Anchors &amp; Cheat-Sheet</h2>
@@ -1471,11 +1421,7 @@
       </div>
     </section>
 
-    <!-- ======================================================================
-         TAB 4: WARM-UP & COOL-DOWN (DAY-WISE SYNCED TO 2x/WK SPLIT)
-         ====================================================================== -->
     <section id="tab-warmup" class="tab-panel" role="tabpanel">
-      <!-- Built-in Stretch Hold Countdown Timer (30s / 40s / 45s) -->
       <div class="timer-card">
         <div class="timer-top">
           <div>
@@ -1504,7 +1450,6 @@
         </div>
       </div>
 
-      <!-- Day Selector Pills for Warm-Up & Cool-Down -->
       <div class="day-pills" id="warmupDayPills">
         <button type="button" class="day-pill active" data-wday="day1">Mon: Lower &amp; Core A</button>
         <button type="button" class="day-pill" data-wday="day2">Tue: Upper Body A</button>
@@ -1513,7 +1458,6 @@
         <button type="button" class="day-pill" data-wday="walk">Wed &amp; Sat–Sun (Walk)</button>
       </div>
 
-      <!-- Warm-Up & Cool-Down Checklist Card -->
       <div class="card">
         <div class="card-header">
           <h2 class="card-title" id="warmupDayTitle">Day 1 (Mon) — Lower A Warm-Up &amp; Cool-Down</h2>
@@ -1525,16 +1469,10 @@
     </section>
   </div>
 
-  <!-- ========================================================================
-       APPLICATION LOGIC & SAFE STORAGE ENGINE
-       ======================================================================== -->
   <script>
     (function () {
       'use strict';
 
-      /* ----------------------------------------------------------------------
-         0. SANDBOX-SAFE STORAGE WRAPPER (Prevents SecurityError in WebViews)
-         ---------------------------------------------------------------------- */
       const memoryFallback = {};
       const safeStorage = {
         get(key) {
@@ -1565,22 +1503,17 @@
       function saveJSON(key, val) {
         try {
           safeStorage.set(key, JSON.stringify(val));
-        } catch (e) {
-          // Ignore serialization errors
-        }
+        } catch (e) {}
       }
 
-      /* ----------------------------------------------------------------------
-         1. DEFAULT DATA & STORAGE KEYS
-         ---------------------------------------------------------------------- */
       const STORAGE_KEYS = {
         THEME: 'recompos_v2_theme',
         HABITS: 'recompos_v2_habits',
-        EX_ROUNDS: 'recompos_v30_ex_rounds',
-        ACTIVE_DAY: 'recompos_v30_active_day',
+        EX_ROUNDS: 'recompos_v35_ex_rounds',
+        ACTIVE_DAY: 'recompos_v35_active_day',
         KITCHEN: 'recompos_v2_kitchen_prep',
-        WARMUPS: 'recompos_v30_warmups',
-        ACTIVE_WDAY: 'recompos_v30_active_wday'
+        WARMUPS: 'recompos_v35_warmups',
+        ACTIVE_WDAY: 'recompos_v35_active_wday'
       };
 
       const HABIT_ITEMS = [
@@ -1644,35 +1577,35 @@
           title: 'Day 1 (Mon) — Lower Body & Core A (3 Strict Rounds • ~35 Mins)',
           exercises: [
             {
-              id: 'v3_d1_1',
-              name: '1. Wide-Stance Sumo Squats — 2×3 kg DBs',
+              id: 'v35_d1_1',
+              name: '1. Wide-Stance Sumo Squats — 2×3 kg DBs (Best for Quads/Glutes)',
               reps: '12–15 reps',
               rounds: 3,
-              focus: 'Quads, inner thighs & glutes — hold DBs at chest height, lower for 3s, and pause 1s at the bottom.'
+              focus: 'Hold DBs at chest height (goblet style), lower for 3s, pause 1s at bottom. Constant gravity load builds legs cleanly without extra band setup.'
             },
             {
-              id: 'v3_d1_2',
+              id: 'v35_d1_2',
               name: '2. Controlled Dumbbell RDLs — 2×3 kg DBs (Stop Mid-Shin)',
               reps: '10–12 reps',
               rounds: 2,
               focus: 'Hamstrings & glutes (Anti-DOMS dose) — slide DBs down thighs and STOP 6–10 inches above floor when hips stop pushing back.'
             },
             {
-              id: 'v3_d1_3',
+              id: 'v35_d1_3',
               name: '3. Standing Calf Raises — 2×3 kg DBs',
               reps: '15–20 reps',
               rounds: 3,
               focus: 'Calves & ankle stability — drive high onto toes and hold 1 full second at the top.'
             },
             {
-              id: 'v3_d1_4',
+              id: 'v35_d1_4',
               name: '4. Supported Lying Leg Raises — Bodyweight',
               reps: '10–12 slow reps',
               rounds: 3,
               focus: 'Lower abs — hands under glutes, stop lowering the instant your lower back begins to lift.'
             },
             {
-              id: 'v3_d1_5',
+              id: 'v35_d1_5',
               name: '5. Bird-Dogs — Bodyweight',
               reps: '8 reps/side',
               rounds: 3,
@@ -1681,45 +1614,45 @@
           ]
         },
         day2: {
-          title: 'Day 2 (Tue) — Upper Body A: Push, Pull & Arms (3 Strict Rounds • ~35 Mins)',
+          title: 'Day 2 (Tue) — Upper Body A: DB Chest, Band Pull & Arms (~35 Mins)',
           exercises: [
             {
-              id: 'v3_d2_1',
-              name: '1. Mid-Anchor Chest Press — Black or Blue Band',
-              reps: '12–15 reps',
+              id: 'v35_d2_1',
+              name: '1. Dumbbell Floor Press — 2×3 kg DBs (Better for Chest than Bands)',
+              reps: '12–15 slow reps',
               rounds: 3,
-              focus: 'Chest & front delts — staggered stance, press smoothly without flaring ribs.'
+              focus: 'Chest & triceps — elbows at ~45°, lower until triceps gently kiss floor, press up smoothly with a 1s squeeze at the top.'
             },
             {
-              id: 'v3_d2_2',
-              name: '2. Mid-Anchor Rows — Black or Blue Band',
+              id: 'v35_d2_2',
+              name: '2. Mid-Anchor Rows — Black + Green Band (Better for Back than DBs)',
               reps: '12–15 reps',
               rounds: 3,
               focus: 'Mid-back & lats — pull handles to lower ribs and squeeze shoulder blades together for 1s.'
             },
             {
-              id: 'v3_d2_3',
-              name: '3. Lateral Raises — 2×3 kg DBs',
+              id: 'v35_d2_3',
+              name: '3. Lateral Raises — 2×3 kg DBs (Best for Side-Delt Width)',
               reps: '12–15 reps',
               rounds: 3,
-              focus: 'Side-delt V-taper width — lift to shoulder height and lower under control for 3s.'
+              focus: 'V-taper width — lift to shoulder height with soft elbows and lower under control for 3s.'
             },
             {
-              id: 'v3_d2_4',
+              id: 'v35_d2_4',
               name: '4. Mid-Anchor Face Pulls — Green Band',
               reps: '15 reps',
               rounds: 3,
               focus: 'Rear delts & posture — pull toward forehead with elbows high and thumbs back.'
             },
             {
-              id: 'v3_d2_5',
-              name: '5. Strict Hammer Curls — 2×3 kg DBs',
+              id: 'v35_d2_5',
+              name: '5. Strict Hammer Curls — 2×3 kg DBs (Best for Biceps/Brachialis)',
               reps: '12–15 reps',
               rounds: 3,
               focus: 'Biceps & outer forearm — elbows pinned to ribs, 3s slow lowering, start left arm first.'
             },
             {
-              id: 'v3_d2_6',
+              id: 'v35_d2_6',
               name: '6. Forearm Finisher: Band Reverse Curls + Hand Gripper',
               reps: '15 + 12/hand',
               rounds: 2,
@@ -1732,87 +1665,87 @@
           title: 'Day 3 (Thu) — Lower Body & Core B (3 Strict Rounds • ~35 Mins)',
           exercises: [
             {
-              id: 'v3_d3_1',
-              name: '1. Glute Bridges (2s Top Squeeze) — Bodyweight or 2×3 kg DBs',
+              id: 'v35_d3_1',
+              name: '1. Glute Bridges (2s Top Squeeze) — 2×3 kg DBs on Hips',
               reps: '15 reps',
               rounds: 3,
               focus: 'Glutes & lower-back support — drive through heels, squeeze glutes hard at top without overarching lower back.'
             },
             {
-              id: 'v3_d3_2',
+              id: 'v35_d3_2',
               name: '2. Controlled Dumbbell RDLs — 2×3 kg DBs (Stop Mid-Shin)',
               reps: '10–12 reps',
               rounds: 2,
               focus: '2nd weekly hamstring stimulus — stop 6–10 inches above floor; builds resilience without soreness.'
             },
             {
-              id: 'v3_d3_3',
+              id: 'v35_d3_3',
               name: '3. Wall Sits — Bodyweight or 2×3 kg DBs',
               reps: '30–45s hold',
               rounds: 3,
-              focus: 'Quads & zero-knee-stress tension — back flat against a wall, knees at ~90°, hold 2×3 kg DBs at your sides or on thighs for extra load.'
+              focus: 'Quads & zero-knee-stress tension — back flat against a wall, knees at ~90°, hold 2×3 kg DBs at your sides or on thighs.'
             },
             {
-              id: 'v3_d3_4',
+              id: 'v35_d3_4',
               name: '4. Standing Calf Raises — 2×3 kg DBs',
               reps: '15–20 reps',
               rounds: 3,
               focus: '2nd weekly calf stimulus — full stretch at bottom, 1s pause at peak contraction.'
             },
             {
-              id: 'v3_d3_5',
-              name: '5. Forearm Plank (or Palm Plank) — Bodyweight',
+              id: 'v35_d3_5',
+              name: '5. Straight-Arm Palm Plank — Bodyweight',
               reps: '30–40s hold',
               rounds: 3,
-              focus: 'Anti-extension core & glutes — rigid straight line from head to heels, squeeze glutes, tuck tailbone slightly so lower back stays flat.'
+              focus: 'Anti-extension core & glutes — rigid straight line from head to heels, squeeze glutes, tuck tailbone slightly.'
             }
           ]
         },
         day4: {
-          title: 'Day 4 (Fri) — Upper Body B: V-Taper, Press & Cond. (3 Strict Rounds • ~35 Mins)',
+          title: 'Day 4 (Fri) — Upper Body B: V-Taper, DB Press & Arms (~35 Mins)',
           exercises: [
             {
-              id: 'v3_d4_1',
-              name: '1. Low-Anchor Overhead Shoulder Press — Red or Blue Band',
-              reps: '10–12 reps',
+              id: 'v35_d4_1',
+              name: '1. Dumbbell Overhead Shoulder Press — 2×3 kg DBs (Better Control than Bands)',
+              reps: '12–15 reps',
               rounds: 3,
-              focus: 'Overhead delts — brace abs and squeeze glutes so lower back stays neutral.'
+              focus: 'Overhead delts — press straight up without flaring ribs, lower slowly to ear level.'
             },
             {
-              id: 'v3_d4_2',
-              name: '2. High-Anchor Lat Pulldowns — Black or Blue Band',
+              id: 'v35_d4_2',
+              name: '2. High-Anchor Lat Pulldowns — Black + Green Band (Best for Lats)',
               reps: '12–15 reps',
               rounds: 3,
               focus: 'Lat width & V-taper — kneel or sit tall, pull elbows down toward ribs with chest up.'
             },
             {
-              id: 'v3_d4_3',
-              name: '3. Standard Floor Push-Ups (or Incline) — Bodyweight',
-              reps: '8–12 reps',
+              id: 'v35_d4_3',
+              name: '3. Dumbbell Floor Press (or Push-Ups) — 2×3 kg DBs / BW',
+              reps: '10–15 reps',
               rounds: 3,
-              focus: '2nd weekly chest & front-delt stimulus — rigid straight line from head to heels.'
+              focus: '2nd weekly chest & front-delt stimulus — slow 3s negative for extra chest growth.'
             },
             {
-              id: 'v3_d4_4',
-              name: '4. High-Anchor Tricep Pushdowns — Red or Blue Band',
+              id: 'v35_d4_4',
+              name: '4. High-Anchor Tricep Pushdowns — Red or Blue Band (Best for Triceps)',
               reps: '12–15 reps',
               rounds: 3,
               focus: 'Triceps definition — pin elbows to ribs and lock out fully at the bottom.'
             },
             {
-              id: 'v3_d4_5',
+              id: 'v35_d4_5',
               name: '5. Bent-Over Rear Delt Flyes — 2×3 kg DBs',
               reps: '12–15 reps',
               rounds: 3,
               focus: '2nd weekly upper-back/rear-delt hit — hinge slightly, raise arms out smoothly.'
             },
             {
-              id: 'v3_d4_6',
-              name: '6. Conditioning Finisher: Overhead Carry + Fast Band Punches',
+              id: 'v35_d4_6',
+              name: '6. Conditioning Finisher: DB Overhead Carry + Fast Band Punches',
               reps: '30s + 30s',
               rounds: 2,
               isFinisher: true,
-              focus: 'Core stability & heart rate — 30s slow DB overhead walk + 30s crisp Yellow/Green band punches.'
+              focus: 'Core stability & heart rate — 30s slow DB overhead walk + 30s crisp Green band punches.'
             }
           ]
         },
@@ -1824,103 +1757,100 @@
 
       const WARMUP_DAYS = {
         day1: {
-          title: 'Day 1 (Mon) — Lower A Warm-Up & Anti-DOMS Cool-Down',
-          warmupLabel: 'Warm-Up (4–5 mins)',
+          title: 'Day 1 (Mon) — Lower A Warm-Up (No Squats / No Lunges) & Cool-Down',
+          warmupLabel: 'Warm-Up (4–5 mins • Non-Redundant)',
           warmup: [
-            { id: 'v3_wm_1_1', name: '1. Front-to-Back & Side Leg Swings', reps: '10 / direction', focus: 'Lubricates hip joint & warms hamstrings/adductors gently' },
-            { id: 'v3_wm_1_2', name: '2. Walking Lunges or Dynamic Hip Openers', reps: '6 / side', focus: 'Opens hip flexors and wakes up glutes without repeating RDL hinges' },
-            { id: 'v3_wm_1_3', name: '3. Bodyweight Sumo Squats', reps: '10 reps', focus: 'Opens inner thighs & primes knee tracking' },
-            { id: 'v3_wm_1_4', name: '4. Dead Bug Heel Taps', reps: '6 / side', focus: 'Activates deep lower abs before supported leg raises' },
-            { id: 'v3_wm_1_5', name: '5. Ankle Circles & Calf Pumps', reps: '30 sec', focus: 'Prepares ankles & calves for squats and calf raises' }
+            { id: 'v35_wm_1_1', name: '1. Front-to-Back & Side Leg Swings', reps: '10 / direction', focus: 'Lubricates hip joint & warms hamstrings/adductors gently' },
+            { id: 'v35_wm_1_2', name: '2. 90/90 Dynamic Hip Openers', reps: '6 / side', focus: 'Opens hip capsule & internal/external rotation — zero lunges' },
+            { id: 'v35_wm_1_3', name: '3. Standing Knee-High Hip Circles', reps: '8 / side', focus: 'Primes hip tracking & glutes — zero duplicate squats' },
+            { id: 'v35_wm_1_4', name: '4. Dead Bug Heel Taps', reps: '6 / side', focus: 'Activates deep lower abs before supported leg raises' },
+            { id: 'v35_wm_1_5', name: '5. Ankle Circles & Calf Pumps', reps: '30 sec', focus: 'Prepares ankles & calves for circuit squats and calf raises' }
           ],
           cooldownLabel: 'Cool-Down (4–5 mins)',
           cooldown: [
-            { id: 'v3_cd_1_1', name: '1. Supine Knee-to-Chest Lower Back Release', reps: '40 sec', focus: 'Switches off spinal erectors immediately after RDLs' },
-            { id: 'v3_cd_1_2', name: '2. Gentle Seated Hamstring Stretch (Soft Knee)', reps: '40s / side', focus: 'Flushes blood through hamstrings without over-pulling' },
-            { id: 'v3_cd_1_3', name: '3. Kneeling Hip-Flexor Stretch', reps: '40s / side', focus: 'Releases hip flexors after supported leg raises' },
-            { id: 'v3_cd_1_4', name: '4. Seated Adductor Butterfly Stretch', reps: '40 sec', focus: 'Eases inner-thigh tension from wide sumo squats' },
-            { id: 'v3_cd_1_5', name: '5. Wall Calf & Achilles Stretch', reps: '30s / side', focus: 'Keeps calves loose for your daily 10k–12k step count' }
+            { id: 'v35_cd_1_1', name: '1. Supine Knee-to-Chest Lower Back Release', reps: '40 sec', focus: 'Switches off spinal erectors immediately after RDLs' },
+            { id: 'v35_cd_1_2', name: '2. Gentle Seated Hamstring Stretch (Soft Knee)', reps: '40s / side', focus: 'Flushes blood through hamstrings without over-pulling' },
+            { id: 'v35_cd_1_3', name: '3. Kneeling Hip-Flexor Stretch', reps: '40s / side', focus: 'Releases hip flexors after supported leg raises' },
+            { id: 'v35_cd_1_4', name: '4. Seated Adductor Butterfly Stretch', reps: '40 sec', focus: 'Eases inner-thigh tension from wide sumo squats' },
+            { id: 'v35_cd_1_5', name: '5. Wall Calf & Achilles Stretch', reps: '30s / side', focus: 'Keeps calves loose for your daily 10k–12k step count' }
           ]
         },
         day2: {
           title: 'Day 2 (Tue) — Upper Body A Warm-Up & Cool-Down',
           warmupLabel: 'Warm-Up (4–5 mins)',
           warmup: [
-            { id: 'v3_wm_2_1', name: '1. Arm Circles Forward & Backward', reps: '20s each', focus: 'Warms shoulder capsules before pressing & lateral raises' },
-            { id: 'v3_wm_2_2', name: '2. Band Pull-Aparts or High-to-Low Band Sweeps', reps: '12 reps', focus: 'Activates rear delts & mid-traps for rows and face pulls' },
-            { id: 'v3_wm_2_3', name: '3. Thoracic Spine Open-Book Rotations', reps: '6 / side', focus: 'Unlocks mid-back posture so shoulders move cleanly' },
-            { id: 'v3_wm_2_4', name: '4. Incline Scapular Push-Ups', reps: '10 reps', focus: 'Primes serratus & chest for band chest press' },
-            { id: 'v3_wm_2_5', name: '5. Wrist & Forearm Circles', reps: '20 sec', focus: 'Prepares wrists & elbows for hammer curls and gripper work' }
+            { id: 'v35_wm_2_1', name: '1. Arm Circles Forward & Backward', reps: '20s each', focus: 'Warms shoulder capsules before DB floor press & lateral raises' },
+            { id: 'v35_wm_2_2', name: '2. Band Pull-Aparts (Green Band)', reps: '12 reps', focus: 'Activates rear delts & mid-traps for rows and face pulls' },
+            { id: 'v35_wm_2_3', name: '3. Thoracic Spine Open-Book Rotations', reps: '6 / side', focus: 'Unlocks mid-back posture so shoulders move cleanly' },
+            { id: 'v35_wm_2_4', name: '4. Incline Scapular Push-Ups', reps: '10 reps', focus: 'Primes serratus & chest for DB floor press' },
+            { id: 'v35_wm_2_5', name: '5. Wrist & Forearm Circles', reps: '20 sec', focus: 'Prepares wrists & elbows for hammer curls and gripper work' }
           ],
           cooldownLabel: 'Cool-Down (4–5 mins)',
           cooldown: [
-            { id: 'v3_cd_2_1', name: '1. Doorway Chest & Front-Delt Stretch', reps: '40s / side', focus: 'Opens pecs after band chest presses' },
-            { id: 'v3_cd_2_2', name: '2. Doorframe Single-Arm Lat Stretch', reps: '40s / side', focus: 'Lengthens lats & mid-back after rows' },
-            { id: 'v3_cd_2_3', name: '3. Cross-Body Rear-Delt Stretch', reps: '30s / side', focus: 'Releases posterior shoulder tension after lateral raises & face pulls' },
-            { id: 'v3_cd_2_4', name: '4. Wall Bicep & Forearm Flexor Stretch', reps: '30s / side', focus: 'Decompresses biceps & forearms after curls and gripper sets' },
-            { id: 'v3_cd_2_5', name: '5. Chin Tucks & Upper-Trap Neck Release', reps: '30s / side', focus: 'Relieves neck tightness and reinforces upright posture' }
+            { id: 'v35_cd_2_1', name: '1. Doorway Chest & Front-Delt Stretch', reps: '40s / side', focus: 'Opens pecs after DB floor press' },
+            { id: 'v35_cd_2_2', name: '2. Doorframe Single-Arm Lat Stretch', reps: '40s / side', focus: 'Lengthens lats & mid-back after rows' },
+            { id: 'v35_cd_2_3', name: '3. Cross-Body Rear-Delt Stretch', reps: '30s / side', focus: 'Releases posterior shoulder tension after lateral raises & face pulls' },
+            { id: 'v35_cd_2_4', name: '4. Wall Bicep & Forearm Flexor Stretch', reps: '30s / side', focus: 'Decompresses biceps & forearms after curls and gripper sets' },
+            { id: 'v35_cd_2_5', name: '5. Chin Tucks & Upper-Trap Neck Release', reps: '30s / side', focus: 'Relieves neck tightness and reinforces upright posture' }
           ]
         },
         day3: {
-          title: 'Day 3 (Thu) — Lower B Warm-Up & Anti-DOMS Cool-Down',
-          warmupLabel: 'Warm-Up (4–5 mins)',
+          title: 'Day 3 (Thu) — Lower B Warm-Up (No Squats / No Lunges) & Cool-Down',
+          warmupLabel: 'Warm-Up (4–5 mins • Non-Redundant)',
           warmup: [
-            { id: 'v3_wm_3_1', name: '1. Brisk March + Hip Circles', reps: '45 sec', focus: 'Boosts lower-body circulation ahead of 2nd leg session' },
-            { id: 'v3_wm_3_2', name: '2. Side-to-Side Leg Swings (Dynamic)', reps: '10 / leg', focus: 'Opens hip adductors and warms up glute stabilizers without repeating bridges' },
-            { id: 'v3_wm_3_3', name: '3. Inchworm Walks (No Push-Up)', reps: '5 slow reps', focus: 'Dynamically warms hamstrings, calves, and core without repeating hip hinges' },
-            { id: 'v3_wm_3_4', name: '4. Assisted Split-Squat Pulse', reps: '6 / leg', focus: 'Warms quads, ankles & balance before wall sits' },
-            { id: 'v3_wm_3_5', name: '5. Cat-Cow & Gentle Core Brace', reps: '30 sec', focus: 'Mobilizes the spine and wakes up deep abs before planks' }
+            { id: 'v35_wm_3_1', name: '1. Brisk March + Hip Circles', reps: '45 sec', focus: 'Boosts lower-body circulation ahead of 2nd leg session' },
+            { id: 'v35_wm_3_2', name: '2. Side-to-Side Leg Swings (Dynamic)', reps: '10 / leg', focus: 'Opens hip adductors and warms up glute stabilizers' },
+            { id: 'v35_wm_3_3', name: '3. Inchworm Walks (No Push-Up)', reps: '5 slow reps', focus: 'Dynamically warms hamstrings, calves, and core' },
+            { id: 'v35_wm_3_4', name: '4. Seated Hip Internal/External Wipers', reps: '8 / side', focus: 'Prepares hips & knees before wall sits — zero lunges or split-squats' },
+            { id: 'v35_wm_3_5', name: '5. Cat-Cow & Gentle Core Brace', reps: '30 sec', focus: 'Mobilizes the spine and wakes up deep abs before palm planks' }
           ],
           cooldownLabel: 'Cool-Down (4–5 mins)',
           cooldown: [
-            { id: 'v3_cd_3_1', name: '1. Seated Figure-4 Glute Stretch', reps: '40s / side', focus: 'Releases glutes & piriformis after bridges and wall sits' },
-            { id: 'v3_cd_3_2', name: '2. Supine Knee-to-Chest + Gentle Spinal Twist', reps: '35s / side', focus: 'Decompresses lower back & obliques after RDLs and planks' },
-            { id: 'v3_cd_3_3', name: '3. Gentle Hamstring Stretch (Strap or Towel)', reps: '40s / side', focus: 'Prevents next-day hamstring stiffness' },
-            { id: 'v3_cd_3_4', name: '4. Standing Quad Stretch', reps: '30s / side', focus: 'Lengthens front thighs after wall sits' },
-            { id: 'v3_cd_3_5', name: '5. Wall Calf Stretch', reps: '30s / side', focus: 'Recovers calves after 2nd weekly calf session' }
+            { id: 'v35_cd_3_1', name: '1. Seated Figure-4 Glute Stretch', reps: '40s / side', focus: 'Releases glutes & piriformis after bridges and wall sits' },
+            { id: 'v35_cd_3_2', name: '2. Supine Knee-to-Chest + Gentle Spinal Twist', reps: '35s / side', focus: 'Decompresses lower back & obliques after RDLs and planks' },
+            { id: 'v35_cd_3_3', name: '3. Gentle Hamstring Stretch (Strap or Towel)', reps: '40s / side', focus: 'Prevents next-day hamstring stiffness' },
+            { id: 'v35_cd_3_4', name: '4. Standing Quad Stretch', reps: '30s / side', focus: 'Lengthens front thighs after wall sits' },
+            { id: 'v35_cd_3_5', name: '5. Wall Calf Stretch', reps: '30s / side', focus: 'Recovers calves after 2nd weekly calf session' }
           ]
         },
         day4: {
           title: 'Day 4 (Fri) — Upper Body B Warm-Up & Cool-Down',
           warmupLabel: 'Warm-Up (4–5 mins)',
           warmup: [
-            { id: 'v3_wm_4_1', name: '1. Jumping Jacks or Brisk March with Arm Swings', reps: '45 sec', focus: 'Elevates heart rate & warms shoulder girdle' },
-            { id: 'v3_wm_4_2', name: '2. Wall Slides / Overhead Reach Drills', reps: '10 slow reps', focus: 'Opens overhead mobility for band shoulder press & overhead carry' },
-            { id: 'v3_wm_4_3', name: '3. Band Pull-Aparts (Light Tension)', reps: '12 reps', focus: 'Primes rear delts & scapular control for lat pulldowns' },
-            { id: 'v3_wm_4_4', name: '4. Cat-Cow Spinal Mobility', reps: '8 cycles', focus: 'Mobilizes upper and lower spine cleanly' },
-            { id: 'v3_wm_4_5', name: '5. Tricep & Elbow Warm-Up Extensions', reps: '12 reps', focus: 'Lubricates elbow joints before push-ups and tricep pushdowns' }
+            { id: 'v35_wm_4_1', name: '1. Jumping Jacks or Brisk March with Arm Swings', reps: '45 sec', focus: 'Elevates heart rate & warms shoulder girdle' },
+            { id: 'v35_wm_4_2', name: '2. Wall Slides / Overhead Reach Drills', reps: '10 slow reps', focus: 'Opens overhead mobility for DB overhead press & carry' },
+            { id: 'v35_wm_4_3', name: '3. Band Pull-Aparts (Light Tension)', reps: '12 reps', focus: 'Primes rear delts & scapular control for lat pulldowns' },
+            { id: 'v35_wm_4_4', name: '4. Cat-Cow Spinal Mobility', reps: '8 cycles', focus: 'Mobilizes upper and lower spine cleanly' },
+            { id: 'v35_wm_4_5', name: '5. Tricep & Elbow Warm-Up Extensions', reps: '12 reps', focus: 'Lubricates elbow joints before DB floor press and tricep pushdowns' }
           ],
           cooldownLabel: 'Cool-Down (4–5 mins)',
           cooldown: [
-            { id: 'v3_cd_4_1', name: "1. Child's Pose with Side-to-Side Lat Reach", reps: '45 sec', focus: 'Stretches lats, shoulders, and lower back after pulldowns & carries' },
-            { id: 'v3_cd_4_2', name: '2. Doorway Chest & Anterior Delt Stretch', reps: '40s / side', focus: 'Opens chest & front delts after push-ups and fast punches' },
-            { id: 'v3_cd_4_3', name: '3. Overhead Tricep Stretch', reps: '30s / side', focus: 'Releases triceps after pushdowns and overhead pressing' },
-            { id: 'v3_cd_4_4', name: '4. Cross-Body Rear-Delt Stretch', reps: '30s / side', focus: 'Eases rear-shoulder fatigue from rear delt flyes' },
-            { id: 'v3_cd_4_5', name: '5. Deep Diaphragmatic Breathing (Lying Flat)', reps: '5 slow breaths', focus: 'Down-regulates heart rate & anchors ribcage down' }
+            { id: 'v35_cd_4_1', name: "1. Child's Pose with Side-to-Side Lat Reach", reps: '45 sec', focus: 'Stretches lats, shoulders, and lower back after pulldowns & carries' },
+            { id: 'v35_cd_4_2', name: '2. Doorway Chest & Anterior Delt Stretch', reps: '40s / side', focus: 'Opens chest & front delts after pressing and fast punches' },
+            { id: 'v35_cd_4_3', name: '3. Overhead Tricep Stretch', reps: '30s / side', focus: 'Releases triceps after pushdowns and overhead pressing' },
+            { id: 'v35_cd_4_4', name: '4. Cross-Body Rear-Delt Stretch', reps: '30s / side', focus: 'Eases rear-shoulder fatigue from rear delt flyes' },
+            { id: 'v35_cd_4_5', name: '5. Deep Diaphragmatic Breathing (Lying Flat)', reps: '5 slow breaths', focus: 'Down-regulates heart rate & anchors ribcage down' }
           ]
         },
         walk: {
           title: 'Wed & Sat–Sun — Morning Walk & Recovery Protocol',
           warmupLabel: 'Pre-Walk Warm-Up (3 mins)',
           warmup: [
-            { id: 'v3_wm_w1', name: '1. Apply Vaseline / Coconut Oil Barrier + 6–9" Compression Trunks', reps: 'Checklist', focus: 'Eliminates inner-thigh friction during 10k–12k daily steps' },
-            { id: 'v3_wm_w2', name: '2. Ankle Circles & Calf Raises', reps: '15 reps', focus: 'Prevents shin splints & Achilles stiffness' },
-            { id: 'v3_wm_w3', name: '3. Front & Side Leg Swings', reps: '10 / leg', focus: 'Opens stride length smoothly' },
-            { id: 'v3_wm_w4', name: '4. Easy Conversational Pace Start', reps: 'First 3 mins', focus: 'Gradual ramp before settling into ~130 BPM brisk pace' }
+            { id: 'v35_wm_w1', name: '1. Apply Vaseline / Coconut Oil Barrier + 6–9" Compression Trunks', reps: 'Checklist', focus: 'Eliminates inner-thigh friction during 10k–12k daily steps' },
+            { id: 'v35_wm_w2', name: '2. Ankle Circles & Calf Raises', reps: '15 reps', focus: 'Prevents shin splints & Achilles stiffness' },
+            { id: 'v35_wm_w3', name: '3. Front & Side Leg Swings', reps: '10 / leg', focus: 'Opens stride length smoothly' },
+            { id: 'v35_wm_w4', name: '4. Easy Conversational Pace Start', reps: 'First 3 mins', focus: 'Gradual ramp before settling into brisk pace' }
           ],
           cooldownLabel: 'Post-Walk Cool-Down (4 mins)',
           cooldown: [
-            { id: 'v3_cd_w1', name: '1. Wall Calf & Achilles Stretch', reps: '40s / side', focus: 'Relieves lower-leg tension post-walk' },
-            { id: 'v3_cd_w2', name: '2. Kneeling Hip-Flexor Stretch', reps: '40s / side', focus: 'Counters sitting & walking hip-flexor tightness' },
-            { id: 'v3_cd_w3', name: '3. Standing Quad & Adductor Stretch', reps: '30s / side', focus: 'Keeps thighs loose on active recovery days' },
-            { id: 'v3_cd_w4', name: '4. Shower & Dry Promptly + Salt/Lemon Water', reps: 'Checklist', focus: 'Removes sweat salt to prevent skin chafing & restores electrolytes' }
+            { id: 'v35_cd_w1', name: '1. Wall Calf & Achilles Stretch', reps: '40s / side', focus: 'Relieves lower-leg tension post-walk' },
+            { id: 'v35_cd_w2', name: '2. Kneeling Hip-Flexor Stretch', reps: '40s / side', focus: 'Counters sitting & walking hip-flexor tightness' },
+            { id: 'v35_cd_w3', name: '3. Standing Quad & Adductor Stretch', reps: '30s / side', focus: 'Keeps thighs loose on active recovery days' },
+            { id: 'v35_cd_w4', name: '4. Shower & Dry Promptly + Salt/Lemon Water', reps: 'Checklist', focus: 'Removes sweat salt to prevent skin chafing & restores electrolytes' }
           ]
         }
       };
 
-      /* ----------------------------------------------------------------------
-         2. HELPER UTILITIES
-         ---------------------------------------------------------------------- */
       let toastTimer = null;
       function showToast(msg) {
         const el = document.getElementById('toast');
@@ -1949,9 +1879,7 @@
             osc.start(ctx.currentTime + i * 0.18);
             osc.stop(ctx.currentTime + i * 0.18 + 0.16);
           });
-        } catch (e) {
-          // Audio blocked or unsupported
-        }
+        } catch (e) {}
       }
 
       function formatTime(sec) {
@@ -1960,9 +1888,6 @@
         return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
       }
 
-      /* ----------------------------------------------------------------------
-         3. THEME TOGGLE (DARK / LIGHT)
-         ---------------------------------------------------------------------- */
       const themeToggle = document.getElementById('themeToggle');
       const themeIcon = document.getElementById('themeIcon');
       const themeLabel = document.getElementById('themeLabel');
@@ -1989,9 +1914,6 @@
         applyTheme(isLight ? 'dark' : 'light');
       });
 
-      /* ----------------------------------------------------------------------
-         4. 4-TAB SWITCHING
-         ---------------------------------------------------------------------- */
       const tabBtns = document.querySelectorAll('.tab-btn');
       const tabPanels = document.querySelectorAll('.tab-panel');
 
@@ -2011,9 +1933,6 @@
         });
       });
 
-      /* ----------------------------------------------------------------------
-         5. TAB 1: DAILY HABIT CHECKLIST
-         ---------------------------------------------------------------------- */
       let habitState = loadJSON(STORAGE_KEYS.HABITS, {});
       const habitListEl = document.getElementById('habitList');
       const habitBarFill = document.getElementById('habitBarFill');
@@ -2070,9 +1989,6 @@
 
       renderHabits();
 
-      /* ----------------------------------------------------------------------
-         6. TAB 2: WEB AUDIO CIRCUIT REST TIMER
-         ---------------------------------------------------------------------- */
       let timerRemaining = 30;
       let timerInterval = null;
       let timerRunning = false;
@@ -2142,9 +2058,6 @@
         updateTimerUI('');
       });
 
-      /* ----------------------------------------------------------------------
-         7. TAB 2: 2x/WK WORKOUT SELECTOR & PER-WORKOUT ROUND TICKS
-         ---------------------------------------------------------------------- */
       let exRoundsState = loadJSON(STORAGE_KEYS.EX_ROUNDS, {});
       let activeDay = loadJSON(STORAGE_KEYS.ACTIVE_DAY, 'day1');
 
@@ -2176,7 +2089,7 @@
           workoutContainer.innerHTML = `
             <div class="recovery-box">
               <h3>🚶 Active Recovery &amp; Joint Reset (Wed &amp; Sat–Sun)</h3>
-              <p>Zero lifting circuits. Keep your <strong>10,000–12,000 daily steps</strong> active with brisk morning walks (~130 BPM), follow your Warm-Up &amp; Cool-Down tab protocol, hit your 1,900–2,000 kcal nutrition window, and let muscles repair between your Mon/Thu Lower and Tue/Fri Upper sessions.</p>
+              <p>Zero lifting circuits. Keep your <strong>10,000–12,000 daily steps</strong> active with brisk morning walks, follow your Warm-Up &amp; Cool-Down tab protocol, hit your 1,900–2,000 kcal nutrition window, and let muscles repair between your Mon/Thu Lower and Tue/Fri Upper sessions.</p>
             </div>
           `;
           return;
@@ -2245,9 +2158,7 @@
               exRoundsState[ex.id] = rObj;
               saveJSON(STORAGE_KEYS.EX_ROUNDS, exRoundsState);
               renderWorkoutDay(dayKey);
-              if (rObj[rKey]) {
-                showToast(`${rLabel} ticked ✓`);
-              }
+              if (rObj[rKey]) showToast(`${rLabel} ticked ✓`);
             });
 
             roundsRow.appendChild(rBtn);
@@ -2268,9 +2179,7 @@
       resetWorkoutBtn.addEventListener('click', () => {
         const dayObj = WORKOUT_DAYS[activeDay];
         if (dayObj && dayObj.exercises) {
-          dayObj.exercises.forEach((ex) => {
-            delete exRoundsState[ex.id];
-          });
+          dayObj.exercises.forEach((ex) => delete exRoundsState[ex.id]);
           saveJSON(STORAGE_KEYS.EX_ROUNDS, exRoundsState);
           renderWorkoutDay(activeDay);
           showToast('Workout rounds reset');
@@ -2279,9 +2188,6 @@
 
       renderWorkoutDay(activeDay);
 
-      /* ----------------------------------------------------------------------
-         8. TAB 3: KITCHEN SESSION-WISE CHECKLIST & CHICKEN CALCULATOR
-         ---------------------------------------------------------------------- */
       let kitchenState = loadJSON(STORAGE_KEYS.KITCHEN, {});
       const kitchenSessionsContainer = document.getElementById('kitchenSessionsContainer');
       const kitchenProgressBadge = document.getElementById('kitchenProgressBadge');
@@ -2365,7 +2271,6 @@
 
       renderKitchenSessions();
 
-      // Chicken Calculator
       let cutType = 'breast';
       const SHRINK_RATIO = 160 / 220;
 
@@ -2410,9 +2315,6 @@
       rawInput.addEventListener('input', () => updateChickenCalc('raw'));
       updateChickenCalc('raw');
 
-      /* ----------------------------------------------------------------------
-         9. TAB 4: WARM-UP & COOL-DOWN TIMER + DAY-WISE CHECKLISTS
-         ---------------------------------------------------------------------- */
       let stretchRemaining = 45;
       let stretchInterval = null;
       let stretchRunning = false;
@@ -2482,7 +2384,6 @@
         updateStretchUI('');
       });
 
-      // Day-Wise Warm-Up & Cool-Down Renderer
       let warmupState = loadJSON(STORAGE_KEYS.WARMUPS, {});
       let activeWDay = loadJSON(STORAGE_KEYS.ACTIVE_WDAY, 'day1');
 
@@ -2546,19 +2447,16 @@
         warmupDayTitle.textContent = dayObj.title;
         warmupContainer.innerHTML = '';
 
-        // Warm-Up Section
         const wuTag = document.createElement('div');
         wuTag.className = 'phase-tag warmup';
         wuTag.textContent = `🔥 ${dayObj.warmupLabel}`;
         warmupContainer.appendChild(wuTag);
         warmupContainer.appendChild(buildMobilityList(dayObj.warmup, dayKey));
 
-        // Spacer
         const spacer = document.createElement('div');
         spacer.style.height = '18px';
         warmupContainer.appendChild(spacer);
 
-        // Cool-Down Section
         const cdTag = document.createElement('div');
         cdTag.className = 'phase-tag cooldown';
         cdTag.textContent = `❄️ ${dayObj.cooldownLabel}`;
@@ -2575,9 +2473,7 @@
       resetWarmupBtn.addEventListener('click', () => {
         const dayObj = WARMUP_DAYS[activeWDay];
         if (dayObj) {
-          [...dayObj.warmup, ...dayObj.cooldown].forEach((item) => {
-            delete warmupState[item.id];
-          });
+          [...dayObj.warmup, ...dayObj.cooldown].forEach((item) => delete warmupState[item.id]);
           saveJSON(STORAGE_KEYS.WARMUPS, warmupState);
           renderWarmupDay(activeWDay);
           showToast('Warm-up & cool-down reset');
